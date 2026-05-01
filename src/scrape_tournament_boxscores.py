@@ -1,16 +1,18 @@
 """
-NCAA tournament box score scraper — 2026
-Scrapes individual player points from every 2026 NCAA tournament game.
+NCAA tournament box score scraper — multi-year capable
+
+Usage:  python scrape_tournament_boxscores.py [YEAR]   (default: 2026)
 
 Steps:
   1. Fetch the bracket page to discover all game box score URLs
   2. For each game, parse both teams' basic box score tables
   3. Aggregate total points per player across all games
   4. Save:
-       data/raw/tournament_boxscores_2026.csv  — one row per player-game
-       data/raw/player_tournament_pts_2026.csv — one row per player (summed)
+       data/raw/tournament_boxscores_{YEAR}.csv  — one row per player-game
+       data/raw/player_tournament_pts_{YEAR}.csv — one row per player (summed)
 """
 
+import sys
 import os
 import re
 import time
@@ -21,7 +23,7 @@ from bs4 import BeautifulSoup, Comment
 DELAY        = 8      # seconds between every request (success or failure)
 RETRY_DELAY  = 300    # seconds to wait after a 429 before retrying
 MAX_RETRIES  = 12     # 12 × 300 s = up to 1 hour waiting on 429s
-YEAR    = 2026
+YEAR    = int(sys.argv[1]) if len(sys.argv) > 1 else 2026
 BASE    = "https://www.sports-reference.com/cbb"
 DOMAIN  = "https://www.sports-reference.com"
 HEADERS = {"User-Agent": "poc_model/1.0 research project (non-commercial)"}
@@ -29,74 +31,206 @@ OUT_DIR = os.path.join(os.path.dirname(__file__), "..", "data", "raw")
 os.makedirs(OUT_DIR, exist_ok=True)
 
 # SR box score team slug -> Barttorvik team name
+# Covers all common NCAA tournament participants 2022-2026.
+# Unknown slugs fall back to the raw slug with a WARNING printed.
 SLUG_TO_BT = {
-    "air-force":          "Air Force",
-    "alabama":            "Alabama",
-    "alabama-state":      "Alabama St.",
-    "arkansas":           "Arkansas",
-    "arizona":            "Arizona",
-    "arizona-state":      "Arizona St.",
-    "auburn":             "Auburn",
-    "baylor":             "Baylor",
-    "brigham-young":      "BYU",
-    "california-baptist": "Cal Baptist",
-    "clemson":            "Clemson",
-    "connecticut":        "Connecticut",
-    "creighton":          "Creighton",
-    "duke":               "Duke",
-    "florida":            "Florida",
-    "florida-state":      "Florida St.",
-    "furman":             "Furman",
-    "gonzaga":            "Gonzaga",
-    "georgia":            "Georgia",
-    "high-point":         "High Point",
-    "hofstra":            "Hofstra",
-    "houston":            "Houston",
-    "howard":             "Howard",
-    "idaho":              "Idaho",
-    "illinois":           "Illinois",
-    "iowa":               "Iowa",
-    "iowa-state":         "Iowa St.",
-    "kansas":             "Kansas",
-    "kansas-state":       "Kansas St.",
-    "kennesaw-state":     "Kennesaw St.",
-    "kentucky":           "Kentucky",
-    "lehigh":             "Lehigh",
-    "long-island-university": "LIU",
-    "louisville":         "Louisville",
-    "marquette":          "Marquette",
-    "mcneese-state":      "McNeese St.",
-    "miami-fl":           "Miami FL",
-    "michigan":           "Michigan",
-    "michigan-state":     "Michigan St.",
-    "mississippi":        "Ole Miss",
-    "missouri":           "Missouri",
-    "nebraska":           "Nebraska",
-    "north-carolina":     "North Carolina",
-    "north-carolina-state": "N.C. State",
-    "north-dakota-state": "North Dakota St.",
-    "northern-iowa":      "Northern Iowa",
-    "ohio-state":         "Ohio St.",
-    "oklahoma-state":     "Oklahoma St.",
-    "purdue":             "Purdue",
-    "queens-nc":          "Queens",
-    "saint-marys-ca":     "Saint Mary's",
-    "siena":              "Siena",
-    "southern-methodist": "SMU",
-    "st-johns-ny":        "St. John's",
-    "tennessee":          "Tennessee",
-    "tennessee-state":    "Tennessee St.",
-    "texas":              "Texas",
-    "texas-am":           "Texas A&M",
-    "texas-christian":    "TCU",
-    "texas-tech":         "Texas Tech",
-    "ucla":               "UCLA",
-    "utah-state":         "Utah St.",
-    "vanderbilt":         "Vanderbilt",
-    "villanova":          "Villanova",
-    "virginia":           "Virginia",
-    "wright-state":       "Wright St.",
-    "wisconsin":          "Wisconsin",
+    # A
+    "abilene-christian":       "Abilene Christian",
+    "air-force":               "Air Force",
+    "akron":                   "Akron",
+    "alabama":                 "Alabama",
+    "alabama-state":           "Alabama St.",
+    "arizona":                 "Arizona",
+    "arizona-state":           "Arizona St.",
+    "arkansas":                "Arkansas",
+    "arkansas-little-rock":    "Little Rock",
+    "auburn":                  "Auburn",
+    # B
+    "baylor":                  "Baylor",
+    "belmont":                 "Belmont",
+    "boise-state":             "Boise St.",
+    "brigham-young":           "BYU",
+    # C
+    "california-baptist":      "Cal Baptist",
+    "charleston":              "Charleston",
+    "chattanooga":             "Chattanooga",
+    "clemson":                 "Clemson",
+    "colgate":                 "Colgate",
+    "colorado":                "Colorado",
+    "colorado-state":          "Colorado St.",
+    "connecticut":             "Connecticut",
+    "creighton":               "Creighton",
+    # D
+    "delaware":                "Delaware",
+    "drake":                   "Drake",
+    "duke":                    "Duke",
+    "duquesne":                "Duquesne",
+    # F
+    "florida":                 "Florida",
+    "florida-atlantic":        "Florida Atlantic",
+    "florida-state":           "Florida St.",
+    "furman":                  "Furman",
+    # G
+    "georgetown":              "Georgetown",
+    "georgia":                 "Georgia",
+    "gonzaga":                 "Gonzaga",
+    "grand-canyon":            "Grand Canyon",
+    # H
+    "high-point":              "High Point",
+    "hofstra":                 "Hofstra",
+    "houston":                 "Houston",
+    "howard":                  "Howard",
+    # I
+    "idaho":                   "Idaho",
+    "illinois":                "Illinois",
+    "indiana":                 "Indiana",
+    "indiana-state":           "Indiana St.",
+    "iona":                    "Iona",
+    "iowa":                    "Iowa",
+    "iowa-state":              "Iowa St.",
+    # J
+    "jacksonville-state":      "Jacksonville St.",
+    "james-madison":           "James Madison",
+    # K
+    "kansas":                  "Kansas",
+    "kansas-state":            "Kansas St.",
+    "kennesaw-state":          "Kennesaw St.",
+    "kent-state":              "Kent St.",
+    "kentucky":                "Kentucky",
+    # L
+    "lehigh":                  "Lehigh",
+    "long-island-university":  "LIU",
+    "longwood":                "Longwood",
+    "louisiana-lafayette":     "Louisiana",
+    "louisville":              "Louisville",
+    "loyola-chicago":          "Loyola Chicago",
+    # M
+    "marquette":               "Marquette",
+    "maryland":                "Maryland",
+    "mcneese-state":           "McNeese St.",
+    "memphis":                 "Memphis",
+    "miami-fl":                "Miami FL",
+    "michigan":                "Michigan",
+    "michigan-state":          "Michigan St.",
+    "mississippi":             "Ole Miss",
+    "missouri":                "Missouri",
+    "montana-state":           "Montana St.",
+    "morehead-state":          "Morehead St.",
+    "murray-state":            "Murray St.",
+    # N
+    "nebraska":                "Nebraska",
+    "new-mexico-state":        "New Mexico St.",
+    "norfolk-state":           "Norfolk St.",
+    "north-carolina":          "North Carolina",
+    "north-carolina-state":    "N.C. State",
+    "north-dakota-state":      "North Dakota St.",
+    "northern-iowa":           "Northern Iowa",
+    "northern-kentucky":       "Northern Kentucky",
+    "notre-dame":              "Notre Dame",
+    # O
+    "ohio-state":              "Ohio St.",
+    "oklahoma":                "Oklahoma",
+    "oklahoma-state":          "Oklahoma St.",
+    "oral-roberts":            "Oral Roberts",
+    # P
+    "penn-state":              "Penn St.",
+    "pennsylvania":            "Penn",
+    "pittsburgh":              "Pittsburgh",
+    "purdue":                  "Purdue",
+    "purdue-fort-wayne":       "Purdue Fort Wayne",
+    # Q
+    "queens-nc":               "Queens",
+    # R
+    "richmond":                "Richmond",
+    "rutgers":                 "Rutgers",
+    # S
+    "saint-josephs":           "Saint Joseph's",
+    "saint-marys-ca":          "Saint Mary's",
+    "saint-peters":            "Saint Peter's",
+    "samford":                 "Samford",
+    "san-diego-state":         "San Diego St.",
+    "seton-hall":              "Seton Hall",
+    "siena":                   "Siena",
+    "south-dakota-state":      "South Dakota St.",
+    "southern-methodist":      "SMU",
+    "st-johns-ny":             "St. John's",
+    "stetson":                 "Stetson",
+    # T
+    "tennessee":               "Tennessee",
+    "tennessee-state":         "Tennessee St.",
+    "texas":                   "Texas",
+    "texas-am":                "Texas A&M",
+    "texas-christian":         "TCU",
+    "texas-tech":              "Texas Tech",
+    "toledo":                  "Toledo",
+    "tcu":                     "TCU",
+    # U
+    "uc-santa-barbara":        "UC Santa Barbara",
+    "ucla":                    "UCLA",
+    "usc":                     "USC",
+    "utah-state":              "Utah St.",
+    # V
+    "vanderbilt":              "Vanderbilt",
+    "vermont":                 "Vermont",
+    "villanova":               "Villanova",
+    "virginia":                "Virginia",
+    "virginia-tech":           "Virginia Tech",
+    # W
+    "west-virginia":           "West Virginia",
+    "wisconsin":               "Wisconsin",
+    "wright-state":            "Wright St.",
+    "wyoming":                 "Wyoming",
+    # X / Y
+    "xavier":                  "Xavier",
+    "yale":                    "Yale",
+    # Additional teams found in 2022-2025 scrapes
+    "alabama-birmingham":       "UAB",
+    "bryant":                   "Bryant",
+    "cal-state-fullerton":      "Cal St. Fullerton",
+    "california-santa-barbara": "UC Santa Barbara",
+    "college-of-charleston":    "Charleston",
+    "davidson":                 "Davidson",
+    "fairleigh-dickinson":      "Fairleigh Dickinson",
+    "georgia-state":            "Georgia St.",
+    "louisiana-state":          "LSU",
+    "loyola-il":                "Loyola Chicago",
+    "mississippi-state":        "Mississippi St.",
+    "nevada":                   "Nevada",
+    "north-carolina-asheville": "UNC Asheville",
+    "northwestern":             "Northwestern",
+    "princeton":                "Princeton",
+    "providence":               "Providence",
+    "san-francisco":            "San Francisco",
+    "southeast-missouri-state": "Southeast Missouri St.",
+    "southern-california":      "USC",
+    "texas-am-corpus-christi":  "Texas A&M Corpus Chris",
+    "texas-southern":           "Texas Southern",
+    "virginia-commonwealth":    "VCU",
+    # 2024 additions
+    "dayton":                   "Dayton",
+    "grambling":                "Grambling St.",
+    "long-beach-state":         "Long Beach St.",
+    "new-mexico":               "New Mexico",
+    "oakland":                  "Oakland",
+    "oregon":                   "Oregon",
+    "south-carolina":           "South Carolina",
+    "wagner":                   "Wagner",
+    "washington-state":         "Washington St.",
+    "western-kentucky":             "Western Kentucky",
+    # 2025 additions
+    "american":                     "American",
+    "california-san-diego":         "UC San Diego",
+    "liberty":                      "Liberty",
+    "lipscomb":                     "Lipscomb",
+    "montana":                      "Montana",
+    "mount-st-marys":               "Mount St. Mary's",
+    "nebraska-omaha":               "Nebraska Omaha",
+    "north-carolina-wilmington":    "UNC Wilmington",
+    "robert-morris":                "Robert Morris",
+    "saint-francis-pa":             "Saint Francis",
+    "southern-illinois-edwardsville": "SIU Edwardsville",
+    "troy":                         "Troy",
+    "wofford":                      "Wofford",
 }
 
 
@@ -163,12 +297,12 @@ def parse_boxscore_table(soup: BeautifulSoup, table_id: str, team_bt: str, game_
     return rows
 
 
-def get_2026_boxscore_urls(soup: BeautifulSoup):
-    """Return all 2026 NCAA tournament box score URLs from the bracket page."""
+def get_boxscore_urls(soup: BeautifulSoup, year: int):
+    """Return all NCAA tournament box score URLs for the given year."""
     links = set()
     for a in soup.find_all("a", href=True):
         href = a["href"]
-        if re.match(r"/cbb/boxscores/2026-\d{2}-\d{2}", href):
+        if re.match(rf"/cbb/boxscores/{year}-\d{{2}}-\d{{2}}", href):
             links.add(href)
     return sorted(links)
 
@@ -179,7 +313,7 @@ def slug_from_table_id(table_id: str) -> str:
 
 
 def scrape_all():
-    print("=== Tournament Box Score Scraper — 2026 ===\n")
+    print(f"=== Tournament Box Score Scraper — {YEAR} ===\n")
 
     raw_out  = os.path.join(OUT_DIR, f"tournament_boxscores_{YEAR}.csv")
     pts_out  = os.path.join(OUT_DIR, f"player_tournament_pts_{YEAR}.csv")
@@ -199,9 +333,9 @@ def scrape_all():
 
     # Step 1: discover game URLs
     print("[1] Fetching bracket page...")
-    bracket_soup = fetch(f"{BASE}/postseason/2026-ncaa.html")
-    urls = get_2026_boxscore_urls(bracket_soup)
-    print(f"  Found {len(urls)} 2026 tournament game URLs\n")
+    bracket_soup = fetch(f"{BASE}/postseason/{YEAR}-ncaa.html")
+    urls = get_boxscore_urls(bracket_soup, YEAR)
+    print(f"  Found {len(urls)} {YEAR} tournament game URLs\n")
 
     # Step 2: scrape each game, skipping already-done ones
     for i, url in enumerate(urls, 1):

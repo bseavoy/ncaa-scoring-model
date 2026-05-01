@@ -1,17 +1,15 @@
 """
-Barttorvik (T-Rank) scraper — Phase 2, NCAA March Madness 2026
-Used in place of KenPom (which requires login as of 2026).
+Barttorvik (T-Rank) scraper — multi-year capable
+Used in place of KenPom (which requires login).
+
+Usage:  python scrape_barttorvik.py [YEAR]   (default: 2026)
 
 Collects:
-  1. Team efficiency ratings (adjOE, adjDE, Barthag, tempo, SOS, W-L)
-       -> data/raw/team_ratings_2026.csv
-  2. Player advanced stats (ORtg, usage, shooting splits, 63 metrics)
-       -> data/raw/player_advanced_2026.csv
-
-All data is from the free public barttorvik.com API (no login required).
-Rate limit: 3-second pause between requests.
+  1. Team efficiency ratings -> data/raw/team_ratings_{YEAR}.csv
+  2. Player advanced stats   -> data/raw/player_advanced_{YEAR}.csv
 """
 
+import sys
 import time
 import os
 import json
@@ -20,7 +18,7 @@ import requests
 import pandas as pd
 
 DELAY   = 3
-YEAR    = 2026
+YEAR    = int(sys.argv[1]) if len(sys.argv) > 1 else 2026
 BASE    = "https://barttorvik.com"
 HEADERS = {"User-Agent": "poc_model/1.0 research project (non-commercial)"}
 

@@ -1,14 +1,15 @@
 """
-Sports-Reference CBB scraper — Phase 2, NCAA March Madness 2026
-Collects:
-  1. Team basic season stats        -> data/raw/team_stats_2026.csv
-  2. Team advanced season stats     -> data/raw/team_advanced_2026.csv
-  3. Tournament results (2026)      -> data/raw/tournament_results_2026.csv
-  4. Player per-game stats (2026)   -> data/raw/player_pergame_2026.csv
+Sports-Reference CBB scraper — multi-year capable
 
-Rate limit: 3-second pause between requests (respects SR's guidelines).
-Robots.txt: CBB season/tournament pages are permitted for *. Splits pages
-are excluded by robots.txt and are NOT scraped here.
+Usage:  python scrape_sref.py [YEAR]   (default: 2026)
+
+Collects:
+  1. Team basic season stats   -> data/raw/team_stats_{YEAR}.csv
+  2. Team advanced season stats -> data/raw/team_advanced_{YEAR}.csv
+  3. Tournament results        -> data/raw/tournament_results_{YEAR}.csv
+  4. Player per-game stats     -> data/raw/player_pergame_{YEAR}.csv (if available)
+
+Rate limit: 3-second pause between requests.
 """
 
 import time
@@ -20,7 +21,7 @@ import pandas as pd
 from bs4 import BeautifulSoup, Comment
 
 DELAY   = 3          # seconds between requests
-YEAR    = 2026
+YEAR    = int(sys.argv[1]) if len(sys.argv) > 1 else 2026
 BASE    = "https://www.sports-reference.com/cbb"
 HEADERS = {"User-Agent": "poc_model/1.0 research project (non-commercial)"}
 
@@ -34,7 +35,7 @@ def fetch(url: str) -> BeautifulSoup:
     resp = requests.get(url, headers=HEADERS, timeout=30)
     resp.raise_for_status()
     time.sleep(DELAY)
-    return BeautifulSoup(resp.text, "lxml")
+    return BeautifulSoup(resp.text, "html.parser")
 
 
 def extract_table(soup: BeautifulSoup, table_id: str) -> pd.DataFrame:

@@ -1,0 +1,825 @@
+Player,Team,tourn_games,pts_per_game,tourn_pts,tourn_ppg,pred_games,pred_ppg,pred_total
+Steele Venters,Gonzaga,2,4.963,0.0,0.0,2.61,2.733,7.13
+Rashaun Agee,Texas A&M,2,14.6471,29.0,14.5,1.56,14.292,22.23
+Tyon Grant-Foster,Gonzaga,2,11.0571,16.0,8.0,2.61,8.685,22.67
+Monty Bowser,Cal Baptist,1,2.0769,0.0,0.0,1.38,2.203,3.04
+Graham Ike,Gonzaga,2,19.871,44.0,22.0,2.61,14.846,38.75
+Martel Williams,Cal Baptist,1,12.7576,15.0,15.0,1.38,13.139,18.13
+Adam Miller,Gonzaga,2,7.2571,4.0,2.0,2.61,3.383,8.83
+Devin Tillis,Virginia,2,4.129,3.0,1.5,2.88,2.577,7.41
+Jadrian Tracey,VCU,2,9.5556,0.0,0.0,2.49,6.397,15.93
+Brenton Knapper,Santa Clara,1,7.4848,0.0,0.0,2.1,5.322,11.18
+Liam Murphy,Purdue,4,2.3333,3.0,0.75,4.08,1.894,7.73
+Jalen Warley,Gonzaga,2,7.0606,22.0,11.0,2.61,5.308,13.85
+Trey Kaufman-Renn,Purdue,4,14.1622,74.0,18.5,4.08,13.049,53.28
+A.J. Neal,LIU,1,1.8667,0.0,0.0,1.95,3.925,7.65
+Ben Schwieger,Northern Iowa,1,9.6944,2.0,2.0,2.19,8.098,17.71
+Ramon Walker Jr.,Houston,3,2.3448,1.0,0.3333,3.9,4.361,17.03
+Jayden Jackson,Cal Baptist,1,9.0357,2.0,2.0,1.38,8.938,12.33
+Malik Thomas,Virginia,2,12.3889,23.0,11.5,2.88,11.275,32.43
+Chase Courbat,Northern Iowa,1,0.9412,0.0,0.0,2.19,2.863,6.26
+Ali Dibba,Texas A&M,2,5.7353,0.0,0.0,1.56,5.433,8.45
+Zach Clemence,Texas A&M,2,6.9412,9.0,4.5,1.56,7.703,11.98
+Tavari Johnson,Akron,1,19.6571,0.0,0.0,1.47,17.899,26.32
+Jacari White,Virginia,2,9.3548,36.0,18.0,2.88,8.375,24.09
+Amani Lyles,Akron,1,14.8857,0.0,0.0,1.47,15.406,22.66
+Braden Smith,Purdue,4,14.2821,67.0,16.75,4.08,12.138,49.56
+Barry Evans,VCU,2,7.1944,0.0,0.0,2.49,6.413,15.97
+Jacari Lane,Texas A&M,2,6.0909,3.0,1.5,1.56,6.196,9.64
+Donovan Dent,UCLA,2,13.2857,21.0,10.5,2.3,10.88,24.98
+Trey Campbell,Northern Iowa,1,13.7222,14.0,14.0,2.19,12.023,26.3
+Xaivian Lee,Florida,2,11.6,27.0,13.5,2.95,11.568,34.08
+Micah Handlogten,Florida,2,4.1176,10.0,5.0,2.95,5.933,17.48
+Braeden Smith,Gonzaga,2,5.0857,0.0,0.0,2.61,5.804,15.15
+Bowen Hardman,Akron,1,7.6286,0.0,0.0,1.47,9.879,14.53
+Tyrell Ward,VCU,2,5.7419,0.0,0.0,2.49,2.983,7.43
+Halil Barre,Akron,1,3.1111,0.0,0.0,1.47,1.33,1.96
+Emanuel Sharp,Houston,3,15.4595,51.0,17.0,3.9,15.663,61.16
+Dallin Hall,Virginia,2,5.9444,15.0,7.5,2.88,6.846,19.69
+Milos Uzan,Houston,3,11.1081,33.0,11.0,3.9,12.181,47.56
+Jake Ensminger,Santa Clara,1,6.5312,0.0,0.0,2.1,4.664,9.8
+Braden Huff,Gonzaga,2,17.7778,0.0,0.0,2.61,17.226,44.96
+Federiko Federiko,Texas A&M,2,1.8387,0.0,0.0,1.56,3.46,5.38
+Shammah Scott,Akron,1,12.9429,0.0,0.0,1.47,14.024,20.62
+Skyy Clark,UCLA,2,11.5,19.0,9.5,2.3,13.94,32.0
+Fletcher Loyer,Purdue,4,14.0513,64.0,16.0,4.08,15.482,63.21
+Ugonna Onyenso,Virginia,2,6.5,6.0,3.0,2.88,4.998,14.38
+Rylan Griffen,Texas A&M,2,11.1875,10.0,5.0,1.56,10.473,16.29
+Tyler Bilodeau,UCLA,2,17.6452,0.0,0.0,2.3,15.217,34.94
+Hunter Jacobson,Northern Iowa,1,0.25,0.0,0.0,2.19,2.437,5.33
+Pop Isaacs,Texas A&M,2,9.8182,11.0,5.5,1.56,10.507,16.34
+Noah Shelby,Texas A&M,2,1.1111,0.0,0.0,1.56,2.305,3.59
+Evan Mahaffey,Akron,1,10.1714,0.0,0.0,1.47,10.256,15.08
+Leon Bond III,Northern Iowa,1,11.8889,12.0,12.0,2.19,13.567,29.68
+Brendan Yarusso,Santa Clara,1,2.0,0.0,0.0,2.1,4.176,8.77
+Jack Seidler,UCLA,2,0.2857,0.0,0.0,2.3,0.454,1.04
+Steven Jamerson II,UCLA,2,1.8571,4.0,2.0,2.3,3.507,8.05
+Tre'shawn Sheppard,LIU,1,2.1154,0.0,0.0,1.95,3.705,7.22
+Malachi Davis,LIU,1,14.0286,2.0,2.0,1.95,16.274,31.7
+Mackenzie Mgbako,Texas A&M,2,10.4286,0.0,0.0,1.56,8.646,13.45
+Keyshawn Mitchell,VCU,2,3.2,0.0,0.0,2.49,1.536,3.83
+Jace Rayl,Purdue,4,0.0,0.0,0.0,4.08,0.979,4.0
+Marcus Hill,Texas A&M,2,10.2941,4.0,2.0,1.56,10.352,16.1
+Desmond Roberts,Virginia,2,0.0,0.0,0.0,2.88,1.841,5.3
+Carter Lang,Virginia,2,0.4167,0.0,0.0,2.88,0.561,1.61
+Jordann Dumont,VCU,2,0.8889,0.0,0.0,2.49,0.453,1.13
+Bukky Oboye,Santa Clara,1,7.9412,0.0,0.0,2.1,5.847,12.28
+Zach Halligan,Akron,1,2.6176,0.0,0.0,1.47,5.422,7.97
+Marvin Musiime-Kamali,Akron,1,2.0286,0.0,0.0,1.47,2.01,2.96
+Michael Belle,VCU,2,7.2778,0.0,0.0,2.49,7.025,17.49
+Greg Gordon,LIU,1,14.0,12.0,12.0,1.95,21.275,41.44
+Cedric Lath,Houston,3,0.4762,0.0,0.0,3.9,2.51,9.8
+Kyle Pock,Northern Iowa,1,3.6765,0.0,0.0,2.19,4.971,10.87
+RJ Taylor,Northern Iowa,1,2.6,0.0,0.0,2.19,2.26,4.94
+Lazar Djokovic,VCU,2,13.2286,0.0,0.0,2.49,15.602,38.85
+Rueben Chinyelu,Florida,2,10.9143,14.0,7.0,2.95,10.841,31.93
+Jamar Brown,UCLA,2,3.8056,3.0,1.5,2.3,5.042,11.58
+Joaquim ArauzMoore,Gonzaga,2,0.75,0.0,0.0,2.61,2.215,5.78
+Dominique Daniels Jr.,Cal Baptist,1,23.2121,25.0,25.0,1.38,18.066,24.93
+Jonathan Griman,Cal Baptist,1,6.0645,6.0,6.0,1.38,6.993,9.65
+Caleb Johnson,LIU,1,2.5217,7.0,7.0,1.95,4.739,9.23
+Eric Dailey Jr.,UCLA,2,11.6,32.0,16.0,2.3,11.482,26.36
+Thomas Ndong,Cal Baptist,1,4.9375,2.0,2.0,1.38,5.493,7.58
+Kalifa Sakho,Houston,3,2.4118,4.0,1.3333,3.9,3.847,15.02
+Christian Hammond,Santa Clara,1,15.6471,0.0,0.0,2.1,16.842,35.38
+Emmanuel Innocenti,Gonzaga,2,5.9714,16.0,8.0,2.61,5.997,15.65
+Joseph Tugler,Houston,3,8.4324,25.0,8.3333,3.9,7.687,30.02
+Alex Kovatchev,Florida,2,0.5333,5.0,2.5,2.95,1.98,5.83
+Josh Holloway,Texas A&M,2,4.5882,12.0,6.0,1.56,3.388,5.27
+Isaiah Miranda,LIU,1,3.6923,0.0,0.0,1.95,1.421,2.77
+Elijah Gertrude,Virginia,2,1.7059,0.0,0.0,2.88,0.0,0.0
+Xavier Booker,UCLA,2,7.3333,28.0,14.0,2.3,7.645,17.55
+Brandon Williams,UCLA,2,2.6471,3.0,1.5,2.3,2.586,5.94
+Sam Lewis,Virginia,2,10.6389,17.0,8.5,2.88,12.149,34.94
+Thomas Haugh,Florida,2,17.0588,33.0,16.5,2.95,21.306,62.76
+Alex Condon,Florida,2,15.0882,34.0,17.0,2.95,14.214,41.87
+Xinyi Li,LIU,1,0.625,0.0,0.0,1.95,1.452,2.83
+Oscar Cluff,Purdue,4,10.6154,42.0,10.5,4.08,10.944,44.68
+Jamal Fuller,LIU,1,16.2059,11.0,11.0,1.95,21.389,41.66
+Trent Perry,UCLA,2,12.5714,20.0,10.0,2.3,11.467,26.33
+Eric Freeny,UCLA,2,2.0,0.0,0.0,2.3,3.97,9.11
+Jamie Vinson,Texas A&M,2,3.4667,9.0,4.5,1.56,3.251,5.06
+Noah Haaland,Gonzaga,2,2.0,0.0,0.0,2.61,1.462,3.82
+Jack Lusk,Purdue,4,0.0,0.0,0.0,4.08,1.992,8.13
+Brandon Jennings,VCU,2,8.5278,0.0,0.0,2.49,6.837,17.02
+Cade Orness,Gonzaga,2,0.375,0.0,0.0,2.61,0.493,1.29
+Viktor Mikic,Florida,2,1.2941,2.0,1.0,2.95,2.414,7.11
+Allen Graves,Santa Clara,1,11.7714,0.0,0.0,2.1,9.262,19.45
+Elijah Mahi,Santa Clara,1,14.0857,0.0,0.0,2.1,12.208,25.64
+Anthony Peoples Jr.,UCLA,2,0.3333,0.0,0.0,2.3,0.729,1.67
+Boogie Fland,Florida,2,11.6,23.0,11.5,2.95,11.579,34.11
+Chris McDermott,Texas A&M,2,0.7059,2.0,1.0,1.56,4.038,6.28
+Sash Gavalyugov,Santa Clara,1,9.0,0.0,0.0,2.1,9.502,19.96
+Terrence Hill Jr.,VCU,2,14.9722,0.0,0.0,2.49,18.421,45.87
+Conner Groce,Akron,1,0.8462,0.0,0.0,1.47,2.157,3.17
+Eric Mahaffey,Akron,1,7.8235,0.0,0.0,1.47,6.2,9.12
+Sharron Young,Akron,1,7.2353,0.0,0.0,1.47,7.999,11.76
+Rich Brisco,Akron,1,1.0,0.0,0.0,1.47,1.814,2.67
+Jalen Dollar,Cal Baptist,1,1.5,0.0,0.0,1.38,4.661,6.43
+Aaron Fine,Purdue,4,1.2222,0.0,0.0,4.08,1.072,4.38
+C.J. Cox,Purdue,4,8.4615,39.0,9.75,4.08,6.283,25.65
+Devon Malcolm,Cal Baptist,1,5.7879,2.0,2.0,1.38,4.606,6.36
+Ismaila Diagne,Gonzaga,2,1.0714,0.0,0.0,2.61,0.198,0.52
+Daniel Jacobsen,Purdue,4,5.4872,4.0,1.0,4.08,4.405,17.98
+Shadrak Lasu,LIU,1,5.1818,4.0,4.0,1.95,5.192,10.11
+Max Weisbrod,Northern Iowa,1,6.4375,6.0,6.0,2.19,7.216,15.78
+Olivier Rioux,Florida,2,0.6364,2.0,1.0,2.95,1.869,5.51
+Isaiah Brown,Florida,2,5.4848,10.0,5.0,2.95,5.328,15.7
+Urban Klavzar,Florida,2,9.5714,16.0,8.0,2.95,6.65,19.59
+Will Hornseth,Northern Iowa,1,11.1429,10.0,10.0,2.19,11.639,25.46
+Mercy Miller,Houston,3,5.0278,22.0,7.3333,3.9,4.787,18.69
+Chase McCarty,Houston,3,4.1143,17.0,5.6667,3.9,5.081,19.84
+Ismael Diouf,Northern Iowa,1,3.0,0.0,0.0,2.19,3.652,7.99
+Ahmad Nowell,VCU,2,4.5357,0.0,0.0,2.49,5.38,13.4
+Bradey Henige,Cal Baptist,1,4.9091,4.0,4.0,1.38,5.163,7.12
+Jack Benter,Purdue,4,4.3684,3.0,0.75,4.08,5.425,22.15
+Martin Carrere,Virginia,2,0.75,0.0,0.0,2.88,1.749,5.03
+Gicarri Harris,Purdue,4,4.5641,15.0,3.75,4.08,4.974,20.31
+Jordan Tillery,VCU,2,4.3333,0.0,0.0,2.49,0.993,2.47
+Chris Cenac Jr,Houston,3,9.5135,0.0,0.0,3.9,6.667,26.03
+Kingston Flemings,Houston,3,16.0541,38.0,12.6667,3.9,13.914,54.33
+Mason Porter-Brown,LIU,1,7.8,15.0,15.0,1.95,10.297,20.06
+Davis Fogle,Gonzaga,2,8.6333,23.0,11.5,2.61,7.392,19.29
+KJ Cochran,Santa Clara,1,4.7059,0.0,0.0,2.1,4.764,10.01
+Francis Chukwudebelu,Santa Clara,1,1.4167,0.0,0.0,2.1,1.395,2.93
+Thierry Darlan,Santa Clara,1,6.0857,0.0,0.0,2.1,4.016,8.44
+Jomo Goings,LIU,1,9.8,4.0,4.0,1.95,13.624,26.54
+Ognjen Stankovic,Akron,1,2.2778,0.0,0.0,1.47,1.254,1.84
+Mario Saint-Supery,Gonzaga,2,8.6,16.0,8.0,2.61,7.68,20.04
+Max Ndlovu-Fraser,LIU,1,0.7143,0.0,0.0,1.95,2.125,4.14
+Nate Garcia,Cal Baptist,1,2.4375,0.0,0.0,1.38,5.219,7.2
+Jordan Muller,Cal Baptist,1,4.3824,0.0,0.0,1.38,5.534,7.64
+Rene D'Amelio,Cal Baptist,1,2.6111,0.0,0.0,1.38,2.58,3.56
+Miles Daniels,Cal Baptist,1,2.4545,4.0,4.0,1.38,2.358,3.25
+Chance Mallory,Virginia,2,9.3056,12.0,6.0,2.88,7.496,21.56
+Owen Odom,Virginia,2,0.3636,0.0,0.0,2.88,2.51,7.22
+Thijs De Ridder,Virginia,2,15.5556,32.0,16.0,2.88,13.865,39.88
+Omer Mayer,Purdue,4,5.4872,15.0,3.75,4.08,4.046,16.52
+Jeremiah Green,Texas A&M,2,0.875,0.0,0.0,1.56,1.844,2.87
+Nyk Lewis,VCU,2,8.6857,0.0,0.0,2.49,8.266,20.58
+Alex Lloyd,Florida,2,1.2353,2.0,1.0,2.95,1.375,4.05
+Isiah Harwell,Houston,3,3.5625,0.0,0.0,3.9,3.057,11.94
+Faheim Meran,LIU,1,3.1111,0.0,0.0,1.95,2.894,5.64
+CJ Ingram II,Florida,2,2.1905,8.0,4.0,2.95,3.212,9.46
+Tristan Smith,Northern Iowa,1,9.0714,9.0,9.0,2.19,5.585,12.22
+Geon Hutchins,Northern Iowa,1,1.4857,0.0,0.0,2.19,1.695,3.71
+Johann Grünloh,Virginia,2,7.1111,0.0,0.0,2.88,5.913,17.01
+Ruben Dominguez,Texas A&M,2,10.1765,0.0,0.0,1.56,8.492,13.21
+Rienk Mast,Nebraska,3,13.3235,33.0,11.0,2.27,12.305,27.89
+Dante Harris,Tennessee St.,1,11.6667,11.0,11.0,1.0,8.954,8.95
+Yacine Toumi,Hawaii,1,4.3,0.0,0.0,1.0,5.113,5.11
+Dawson Baker,BYU,1,7.5,0.0,0.0,1.25,7.568,9.49
+Jalen Myers,Hawaii,1,2.8571,0.0,0.0,1.0,3.321,3.32
+Hunter Erickson,Hawaii,1,8.4242,0.0,0.0,1.0,7.617,7.62
+Jared Garcia,Nebraska,3,2.9643,0.0,0.0,2.27,2.569,5.82
+Cameron Sheffield,Duke,4,0.5333,0.0,0.0,4.12,0.0,0.0
+Nick Pringle,Arkansas,3,4.6286,6.0,2.0,2.95,5.093,15.04
+Bryce Harris,Howard,1,17.2571,40.0,40.0,1.0,14.442,14.44
+Theo Seng,Troy,1,12.7143,0.0,0.0,1.0,14.151,14.15
+Sam Hoiberg,Nebraska,3,9.2857,18.0,6.0,2.27,9.208,20.87
+Nick Davidson,Clemson,1,9.1143,8.0,8.0,1.68,9.267,15.57
+Isaac Johnson,Hawaii,1,14.1212,0.0,0.0,1.0,14.186,14.19
+Bryce Hopkins,St. John's,3,13.6216,46.0,15.3333,3.47,15.979,55.42
+Trevon Brazile,Arkansas,3,13.0278,34.0,11.3333,2.95,11.966,35.33
+Kendall Blue,Nebraska,3,0.6842,0.0,0.0,2.27,2.223,5.04
+Sadiku Ibine Ayo,St. John's,3,1.7667,0.0,0.0,3.47,1.399,4.85
+Jestin Porter,Clemson,1,9.6286,9.0,9.0,1.68,8.641,14.51
+Ja'Kobi Gillespie,Tennessee,4,18.4054,87.0,21.75,3.12,16.639,51.91
+Seth Trimble,North Carolina,1,14.0,15.0,15.0,1.33,16.04,21.29
+Efrem Johnson,Clemson,1,6.3143,11.0,11.0,1.68,5.311,8.92
+Richie Saunders,BYU,1,18.04,0.0,0.0,1.25,19.628,24.63
+Dre Bullock,Hawaii,1,13.7576,0.0,0.0,1.0,11.261,11.26
+Dillon Mitchell,St. John's,3,8.3243,28.0,9.3333,3.47,8.614,29.88
+Jack Scott,Duke,4,0.5333,0.0,0.0,4.12,0.292,1.21
+Kameryn Mitchell,Troy,1,0.5556,0.0,0.0,1.0,6.235,6.23
+Henri Veesaar,North Carolina,1,17.0323,26.0,26.0,1.33,14.417,19.13
+Felix Okpara,Tennessee,4,7.9714,41.0,10.25,3.12,7.596,23.7
+Jared McGregor,BYU,1,0.0,0.0,0.0,1.25,2.547,3.19
+Kylan Boswell,Illinois,5,12.2667,39.0,7.8,3.71,14.709,54.59
+Malique Ewin,Arkansas,3,9.8378,38.0,12.6667,2.95,8.717,25.73
+Amaree Abram,Tennessee,4,3.2,0.0,0.0,3.12,2.924,9.12
+Ose Okojie,Howard,1,10.7143,30.0,30.0,1.0,8.677,8.68
+Cale Jacobsen,Nebraska,3,4.6286,7.0,2.3333,2.27,4.192,9.5
+Khalil London,Tennessee St.,1,6.375,0.0,0.0,1.0,7.243,7.24
+Maliq Brown,Duke,4,4.9474,24.0,6.0,4.12,3.795,15.65
+Zuby Ejiofor,St. John's,3,16.3243,49.0,16.3333,3.47,13.33,46.23
+RJ Godfrey,Clemson,1,12.0286,15.0,15.0,1.68,12.487,20.97
+Dillon Hunter,Clemson,1,7.5429,8.0,8.0,1.68,8.412,14.13
+Harry Rouhliadeff,Hawaii,1,10.7097,0.0,0.0,1.0,12.745,12.75
+Oziyah Sellers,St. John's,3,10.3243,19.0,6.3333,3.47,9.956,34.53
+Ifeanyi Ufochukwu,Duke,4,0.8,0.0,0.0,4.12,1.074,4.43
+Keba Keita,BYU,1,6.2424,5.0,5.0,1.25,4.931,6.19
+Connor Essegian,Nebraska,3,5.4286,0.0,0.0,2.27,5.358,12.14
+Jalen Pitre,Tennessee St.,1,6.3636,3.0,3.0,1.0,9.972,9.97
+Dylan Darling,St. John's,3,6.8857,16.0,5.3333,3.47,6.482,22.48
+Jamarques Lawrence,Nebraska,3,9.7714,31.0,10.3333,2.27,11.133,25.23
+Corbin Green,Troy,1,1.3571,0.0,0.0,1.0,0.963,0.96
+AJ Redd,Illinois,5,1.3636,2.0,0.4,3.71,5.58,20.71
+Jaylen Carey,Tennessee,4,7.4054,29.0,7.25,3.12,5.481,17.1
+Jake Wahlin,Clemson,1,5.2571,0.0,0.0,1.68,4.678,7.86
+Tyler Mrus,BYU,1,2.0,0.0,0.0,1.25,1.856,2.33
+Kennard Davis Jr.,BYU,1,8.4688,0.0,0.0,1.25,11.728,14.71
+Cam Gillus,Howard,1,10.8,29.0,29.0,1.0,9.421,9.42
+Victor Valdes,Troy,1,14.7879,0.0,0.0,1.0,15.045,15.04
+Thomas Dowd,Troy,1,14.4412,0.0,0.0,1.0,13.054,13.05
+Jake Davis,Illinois,5,5.3514,11.0,2.2,3.71,6.495,24.1
+Jerrell Bellamy,Troy,1,7.9412,0.0,0.0,1.0,5.365,5.37
+Jarin Stevenson,North Carolina,1,8.0606,11.0,11.0,1.33,10.4,13.8
+Cade Phillips,Tennessee,4,3.8,0.0,0.0,3.12,3.729,11.63
+J.P. Estrella,Tennessee,4,9.9697,37.0,9.25,3.12,10.993,34.3
+Zvonimir Ivisic,Illinois,5,6.4324,14.0,2.8,3.71,5.978,22.18
+Ben Humrichous,Illinois,5,5.8378,21.0,4.2,3.71,7.03,26.09
+Carlous Williams,Tennessee St.,1,5.5625,0.0,0.0,1.0,9.746,9.75
+Jaydon Young,North Carolina,1,1.7742,0.0,0.0,1.33,1.742,2.31
+Pryce Sandfort,Nebraska,3,18.1143,63.0,21.0,2.27,16.41,37.19
+Alex Cotton,Howard,1,8.4688,11.0,11.0,1.0,10.211,10.21
+Gytis Nemeiksa,Hawaii,1,9.1515,0.0,0.0,1.0,6.306,6.31
+Andrej Stojakovic,Illinois,5,13.5,69.0,13.8,3.71,15.23,56.52
+Carter Welling,Clemson,1,10.2188,0.0,0.0,1.68,8.307,13.95
+Berke Buyuktuncel,Nebraska,3,6.5455,23.0,7.6667,2.27,4.007,9.08
+Kyan Evans,North Carolina,1,3.9697,0.0,0.0,1.33,4.425,5.87
+Kerrington Kiel,Troy,1,3.8824,0.0,0.0,1.0,4.808,4.81
+D.J. Wagner,Arkansas,3,7.4,16.0,5.3333,2.95,7.844,23.16
+Caleb Foster,Duke,4,8.2727,11.0,2.75,4.12,9.779,40.33
+Billy Richmond III,Arkansas,3,11.1622,38.0,12.6667,2.95,10.171,30.03
+Ayden Kelley,Arkansas,3,0.5714,0.0,0.0,2.95,4.508,13.31
+Karter Knox,Arkansas,3,8.0909,0.0,0.0,2.95,8.986,26.53
+Ace Buckner,Clemson,1,8.3429,5.0,5.0,1.68,8.739,14.68
+Dallas Thomas,Clemson,1,2.2273,3.0,3.0,1.68,4.453,7.48
+Joson Sanon,St. John's,3,7.8649,9.0,3.0,3.47,4.082,14.16
+Cooper Campbell,Troy,1,12.5,0.0,0.0,1.0,16.108,16.11
+Cobi Campbell,Troy,1,9.0303,0.0,0.0,1.0,11.329,11.33
+Austin Cross,Troy,1,3.6471,0.0,0.0,1.0,8.465,8.47
+Evan Griffin,Troy,1,2.2308,0.0,0.0,1.0,4.59,4.59
+James Brown,North Carolina,1,1.2222,0.0,0.0,1.33,2.2,2.92
+Braden Frager,Nebraska,3,11.8485,44.0,14.6667,2.27,13.54,30.69
+Elijah Davis,North Carolina,1,0.5,0.0,0.0,1.33,5.199,6.9
+Patrick Ngongba,Duke,4,10.0938,13.0,3.25,4.12,7.879,32.49
+Isaiah Evans,Duke,4,15.0263,65.0,16.25,4.12,17.603,72.59
+Darren Harris,Duke,4,3.3056,0.0,0.0,4.12,1.099,4.53
+Aaron Hunkin-Claytor,Hawaii,1,6.0,0.0,0.0,1.0,4.588,4.59
+AJ Economou,Hawaii,1,1.4211,0.0,0.0,1.0,3.712,3.71
+Jaden Karuletwa,Arkansas,3,0.5556,0.0,0.0,2.95,1.457,4.3
+Jason Jakstys,Illinois,5,1.3333,0.0,0.0,3.71,0.764,2.84
+Bishop Boswell,Tennessee,4,6.2353,25.0,6.25,3.12,6.941,21.65
+Kavien Jones,Tennessee St.,1,2.6667,0.0,0.0,1.0,10.003,10.0
+JC Brooks,Tennessee St.,1,1.6316,1.0,1.0,1.0,6.235,6.24
+Antoine Lorick III,Tennessee St.,1,9.7879,20.0,20.0,1.0,5.302,5.3
+Lefteris Liotopoulos,St. John's,3,2.9333,5.0,1.6667,3.47,3.69,12.8
+Ian Jackson,St. John's,3,9.4444,24.0,8.0,3.47,5.655,19.61
+Isaiah Brown,Howard,1,2.6364,1.0,1.0,1.0,4.983,4.98
+Jonathan Powell,North Carolina,1,4.7879,3.0,3.0,1.33,4.534,6.02
+John Holbrook,North Carolina,1,0.2,0.0,0.0,1.33,5.143,6.83
+Justin Bolis,Nebraska,3,0.1765,0.0,0.0,2.27,2.177,4.93
+Travis Harper II,Tennessee St.,1,17.1212,13.0,13.0,1.0,16.068,16.07
+Tomislav Ivisic,Illinois,5,10.4118,64.0,12.8,3.71,12.369,45.9
+Aaron Nkrumah,Tennessee St.,1,17.697,21.0,21.0,1.0,16.519,16.52
+Robert Wright III,BYU,1,18.0571,14.0,14.0,1.25,19.783,24.82
+Rubén Prey,St. John's,3,4.2703,0.0,0.0,3.47,4.252,14.75
+Mihailo Boskovic,BYU,1,2.9706,0.0,0.0,1.25,4.055,5.09
+Calvin Robins Jr.,Howard,1,1.4545,0.0,0.0,1.0,4.02,4.02
+Khadim Mboup,BYU,1,2.2353,0.0,0.0,1.25,2.406,3.02
+Dominique Diomande,BYU,1,1.9167,0.0,0.0,1.25,3.419,4.29
+Trent Steinour,Clemson,1,1.0,0.0,0.0,1.68,0.771,1.3
+Zac Foster,Clemson,1,6.9167,0.0,0.0,1.68,2.269,3.81
+Fotis Konstantinidis,St. John's,3,0.4286,0.0,0.0,3.47,3.257,11.3
+Kelvin Odih,St. John's,3,1.5,0.0,0.0,3.47,1.522,5.28
+Casper Pohto,St. John's,3,0.3333,0.0,0.0,3.47,0.926,3.21
+Isaiah Denis,North Carolina,1,1.9,0.0,0.0,1.33,5.184,6.88
+Luka Bogavac,North Carolina,1,9.7879,8.0,8.0,1.33,9.972,13.24
+Evan Smith,North Carolina,1,1.4,0.0,0.0,1.33,0.0,0.0
+Caleb Wilson,North Carolina,1,19.8333,0.0,0.0,1.33,18.472,24.52
+Danas Kazakevicius,Howard,1,3.7059,0.0,0.0,1.0,6.567,6.57
+Travelle Bryson,Howard,1,8.8065,18.0,18.0,1.0,7.158,7.16
+Ed Holland III,Howard,1,1.84,0.0,0.0,1.0,3.5,3.5
+Chase Thompson,Clemson,1,2.2571,2.0,2.0,1.68,5.617,9.44
+Dame Sarr,Duke,4,6.4211,31.0,7.75,4.12,4.802,19.8
+Alex Garcia,Tennessee St.,1,0.7,0.0,0.0,1.0,6.435,6.44
+Meleek Thomas,Arkansas,3,15.6486,57.0,19.0,2.95,17.627,52.04
+Elmir Dzafic,Arkansas,3,0.4286,0.0,0.0,2.95,1.717,5.07
+Amari Evans,Tennessee,4,4.0571,11.0,2.75,3.12,2.991,9.33
+Emmanuel Clarton,Troy,1,1.5,0.0,0.0,1.0,5.037,5.04
+Aleksej Kostić,BYU,1,4.3704,0.0,0.0,1.25,3.815,4.79
+AJ Dybantsa,BYU,1,25.5429,35.0,35.0,1.25,22.89,28.72
+Handje Tamba,St. John's,3,0.625,0.0,0.0,3.47,0.634,2.2
+Brandon Lee,Illinois,5,1.6667,4.0,0.8,3.71,3.671,13.62
+Keaton Wagler,Illinois,5,17.9189,90.0,18.0,3.71,16.721,62.05
+Mihailo Petrovic,Illinois,5,1.6316,0.0,0.0,3.71,0.059,0.22
+Isaiah Kerr,Hawaii,1,6.4194,0.0,0.0,1.0,5.873,5.87
+Zayden High,North Carolina,1,3.4483,4.0,4.0,1.33,4.727,6.27
+Troy Henderson,Tennessee,4,1.75,0.0,0.0,3.12,1.403,4.38
+Clarence Massamba,Tennessee,4,0.3333,0.0,0.0,3.12,1.711,5.34
+DeWayne Brown II,Tennessee,4,4.7714,15.0,3.75,3.12,5.317,16.59
+Nate Ament,Tennessee,4,16.6857,41.0,10.25,3.12,14.679,45.8
+Ethan Burg,Tennessee,4,2.5161,9.0,2.25,3.12,2.733,8.53
+River Smith,Howard,1,0.2727,0.0,0.0,1.0,6.454,6.45
+Julian Johnson,Howard,1,1.2,0.0,0.0,1.0,4.119,4.12
+Shane Frazier,Howard,1,0.8182,0.0,0.0,1.0,4.874,4.87
+BJ Powell,Howard,1,1.5909,2.0,2.0,1.0,5.334,5.33
+Stefan Isailovic,Howard,1,0.75,0.0,0.0,1.0,4.961,4.96
+Jeremiah Johnson,Howard,1,1.2727,0.0,0.0,1.0,2.115,2.12
+Derek Dixon,North Carolina,1,6.5152,11.0,11.0,1.33,5.78,7.67
+Isaac Finlinson,Hawaii,1,9.1818,0.0,0.0,1.0,6.922,6.92
+Leo Curtis,Nebraska,3,1.5882,2.0,0.6667,2.27,4.867,11.03
+Cayden Boozer,Duke,4,7.6579,50.0,12.5,4.12,9.074,37.42
+Nikolas Khamenia,Duke,4,5.7368,20.0,5.0,4.12,7.009,28.9
+Cameron Boozer,Duke,4,22.5,90.0,22.5,4.12,14.722,60.71
+Hunter Carter,Hawaii,1,1.0,0.0,0.0,1.0,1.712,1.71
+Cedric Taylor III,Howard,1,17.1667,35.0,35.0,1.0,12.664,12.66
+Isaiah Sealy,Arkansas,3,2.8947,2.0,0.6667,2.95,3.354,9.9
+Amere Brown,Arkansas,3,0.1429,0.0,0.0,2.95,2.718,8.02
+David Mirkovic,Illinois,5,13.3243,65.0,13.0,3.71,14.055,52.16
+Blake Fagbemi,Illinois,5,0.1818,0.0,0.0,3.71,0.241,0.89
+Javen Colbert,Troy,1,1.9474,0.0,0.0,1.0,6.657,6.66
+Xavion Staton,BYU,1,0.5556,0.0,0.0,1.25,1.46,1.83
+Hikaru Awata,Troy,1,0.2,0.0,0.0,1.0,4.722,4.72
+Damon Howard Jr,Tennessee St.,1,1.7143,0.0,0.0,1.0,5.04,5.04
+Jabrion Spikes,Tennessee St.,1,2.9032,2.0,2.0,1.0,8.806,8.81
+Darius Acuff Jr.,Arkansas,3,23.4722,88.0,29.3333,2.95,25.52,75.34
+Abdullah Ahmed,BYU,1,1.25,0.0,0.0,1.25,0.875,1.1
+Devan Cambridge,UCF,1,5.3939,0.0,0.0,1.0,4.046,4.05
+Devin Askew,Villanova,1,9.8182,3.0,3.0,1.39,9.241,12.82
+Jacob Crews,Missouri,1,8.3636,0.0,0.0,1.0,9.462,9.46
+Kasean Pryor,Louisville,2,2.2174,0.0,0.0,2.24,2.583,5.78
+J'Vonne Hadley,Louisville,2,11.5,12.0,6.0,2.24,10.648,23.81
+Trey Fort,Michigan St.,3,4.1515,23.0,7.6667,2.48,2.142,5.32
+Aly Khalifa,Louisville,2,3.3143,11.0,5.5,2.24,2.682,6.0
+Duke Miles,Vanderbilt,2,16.1429,22.0,11.0,2.52,15.226,38.4
+Jayden Stone,Missouri,1,13.5,21.0,21.0,1.0,14.84,14.84
+Nimari Burnett,Michigan,6,8.225,48.0,8.0,5.95,7.528,44.76
+Joshua Aaron Reaves,Hofstra,1,2.32,0.0,0.0,1.0,1.962,1.96
+Javohn Garcia,McNeese St.,1,11.9333,10.0,10.0,1.0,12.751,12.75
+Themus Fulks,UCF,1,13.9697,0.0,0.0,1.0,11.461,11.46
+Frankie Collins,Vanderbilt,2,7.7778,0.0,0.0,2.52,3.824,9.64
+Will Tschetter,Michigan,6,3.525,10.0,1.6667,5.95,2.911,17.31
+Gus Larson,Queens,1,3.1429,6.0,6.0,1.73,3.526,6.09
+Mike James,Vanderbilt,2,1.4545,0.0,0.0,2.52,0.914,2.31
+Devin McGlockton,Vanderbilt,2,9.4722,15.0,7.5,2.52,10.185,25.69
+Daimion Collins,South Florida,1,4.0303,0.0,0.0,1.59,3.551,5.66
+Jerrell Colbert,McNeese St.,1,5.6176,0.0,0.0,1.0,3.666,3.67
+Ryan Conwell,Louisville,2,18.7647,39.0,19.5,2.24,19.439,43.48
+Izaiyah Nelson,South Florida,1,15.8824,0.0,0.0,1.59,15.353,24.47
+Denzel Aberdeen,Kentucky,2,13.4722,36.0,18.0,1.7,14.193,24.14
+Luke Northweather,Missouri,1,2.95,0.0,0.0,1.0,4.874,4.87
+Spencer Legg,Louisville,2,0.7778,0.0,0.0,2.24,3.633,8.12
+Brandon Klatsky,Georgia,1,1.1429,0.0,0.0,1.0,4.378,4.38
+Jaden Newell,Georgia,1,0.2222,0.0,0.0,1.0,1.323,1.32
+Silas Sunday,Hofstra,1,5.0857,0.0,0.0,1.0,2.519,2.52
+Jevon Porter,Missouri,1,6.1667,0.0,0.0,1.0,10.19,10.19
+Chris Ashby,Queens,1,11.6,8.0,8.0,1.73,9.245,15.96
+Roddy Gayle Jr.,Michigan,6,7.3333,54.0,9.0,5.95,6.889,40.97
+Mark Mitchell,Missouri,1,18.3333,19.0,19.0,1.0,18.052,18.05
+Mason Nicholson,Vanderbilt,2,0.4,0.0,0.0,2.52,1.618,4.08
+Joseph Pinion,South Florida,1,14.6176,0.0,0.0,1.59,14.858,23.68
+Miles Keeffe,Vanderbilt,2,0.4167,0.0,0.0,2.52,1.677,4.23
+Otega Oweh,Kentucky,2,18.6389,53.0,26.5,1.7,19.39,32.98
+Tafara Gapare,Villanova,1,2.8889,0.0,0.0,1.39,2.774,3.85
+George Beale Jr.,UCF,1,3.72,0.0,0.0,1.0,2.93,2.93
+Elijah Hulsewe,UCF,1,1.0588,0.0,0.0,1.0,1.586,1.59
+Jeremy Foumena,UCF,1,3.5385,0.0,0.0,1.0,3.948,3.95
+Jalen Washington,Vanderbilt,2,8.8889,10.0,5.0,2.52,7.092,17.89
+Tyler Nickel,Vanderbilt,2,13.5,28.0,14.0,2.52,14.024,35.37
+German Plotnikov,Hofstra,1,9.3636,12.0,12.0,1.0,8.977,8.98
+Riley Kugel,UCF,1,14.3548,0.0,0.0,1.0,13.363,13.36
+Cruz Davis,Hofstra,1,20.0571,14.0,14.0,1.0,17.925,17.93
+Duke Brennan,Villanova,1,12.4375,15.0,15.0,1.39,13.086,18.16
+Isaiah Jones,South Florida,1,4.4706,0.0,0.0,1.59,3.082,4.91
+Cole Sherman,Louisville,2,1.2,0.0,0.0,2.24,3.273,7.32
+Jaxon Kohler,Michigan St.,3,12.5429,34.0,11.3333,2.48,13.57,33.71
+Nick Sanders,Michigan St.,3,0.4286,0.0,0.0,2.48,0.301,0.75
+Carson Cooper,Michigan St.,3,11.0571,43.0,14.3333,2.48,13.136,32.63
+Justin Abson,Georgia,1,2.9032,2.0,2.0,1.0,2.686,2.69
+Isaac McKneely,Louisville,2,10.9429,32.0,16.0,2.24,11.667,26.09
+DJ Richards,McNeese St.,1,8.3235,9.0,9.0,1.0,2.801,2.8
+Walker Horn,Kentucky,2,0.4286,0.0,0.0,1.7,1.685,2.87
+Shawn Phillips Jr.,Missouri,1,7.6129,6.0,6.0,1.0,5.664,5.66
+Justin Bailey,Georgia,1,4.1613,4.0,4.0,1.0,2.59,2.59
+Charlie May,Michigan,6,0.875,3.0,0.5,5.95,2.416,14.37
+AK Okereke,Vanderbilt,2,9.6389,16.0,8.0,2.52,9.16,23.1
+Jaland Lowe,Kentucky,2,8.0,0.0,0.0,1.7,7.415,12.61
+Avantae Parker,Queens,1,11.1143,6.0,6.0,1.73,12.327,21.29
+Jeremy Fears Jr.,Michigan St.,3,15.2286,32.0,10.6667,2.48,15.353,38.14
+Dylan James,Georgia,1,4.5455,5.0,5.0,1.0,3.972,3.97
+Bryce Lindsay,Villanova,1,12.303,25.0,25.0,1.39,11.893,16.5
+Chris Johnson,UCF,1,6.2188,0.0,0.0,1.0,5.009,5.01
+Jordan Ross,Georgia,1,6.6562,7.0,7.0,1.0,5.192,5.19
+Braden Pierce,Villanova,1,1.1667,0.0,0.0,1.39,3.568,4.95
+Trent Pierce,Missouri,1,10.4,7.0,7.0,1.0,13.342,13.34
+Aday Mara,Michigan,6,12.1,88.0,14.6667,5.95,11.444,68.05
+Kris Parker,UCF,1,1.7273,0.0,0.0,1.0,2.427,2.43
+Mouhamed Dioubate,Kentucky,2,8.8065,21.0,10.5,1.7,10.864,18.48
+Zion Stanford,Villanova,1,1.3,0.0,0.0,1.39,1.916,2.66
+Tyshawn Archie,McNeese St.,1,14.2941,13.0,13.0,1.0,12.902,12.9
+Sebastian Mack,Missouri,1,7.0,0.0,0.0,1.0,8.402,8.4
+Tyler Perkins,Villanova,1,13.697,15.0,15.0,1.39,13.412,18.61
+Elliot Cadeau,Michigan,6,10.5,74.0,12.3333,5.95,11.328,67.36
+Jacolb Fredson-Cole,McNeese St.,1,5.4706,0.0,0.0,1.0,2.243,2.24
+Brandon Garrison,Kentucky,2,4.6667,11.0,5.5,1.7,3.928,6.68
+A.J. Wills,Hofstra,1,3.1667,0.0,0.0,1.0,1.091,1.09
+Yanis Ndjonga,McNeese St.,1,2.4286,0.0,0.0,1.0,0.848,0.85
+Yaxel Lendeborg,Michigan,6,15.075,108.0,18.0,5.95,13.01,77.36
+Garwey Dual,McNeese St.,1,8.3824,16.0,16.0,1.0,7.574,7.57
+Tyler Harris,Vanderbilt,2,5.5,0.0,0.0,2.52,3.956,9.98
+Kobe Rodgers,Louisville,2,3.2941,6.0,3.0,2.24,3.495,7.82
+Coleson Messer,Vanderbilt,2,0.0,0.0,0.0,2.52,0.944,2.38
+Anthony Robinson II,Missouri,1,8.9091,11.0,11.0,1.0,9.044,9.04
+Carl Cherenfant,McNeese St.,1,4.1212,0.0,0.0,1.0,3.498,3.5
+Carson Schwieger,Queens,1,10.1176,0.0,0.0,1.73,11.473,19.81
+Coen Carr,Michigan St.,3,12.0286,51.0,17.0,2.48,12.907,32.06
+Marcus Millender,Georgia,1,11.9697,13.0,13.0,1.0,10.94,10.94
+Jordan Burks,UCF,1,13.303,0.0,0.0,1.0,13.722,13.72
+Nasir Mann,Queens,1,13.3429,10.0,10.0,1.73,12.618,21.79
+Blue Cain,Georgia,1,13.0606,6.0,6.0,1.0,12.564,12.56
+Jesse McCulloch,Michigan St.,3,2.4286,3.0,1.0,2.48,3.363,8.35
+Kur Teng,Michigan St.,3,7.2857,10.0,3.3333,2.48,4.533,11.26
+Colin Walton,Michigan St.,3,0.25,0.0,0.0,2.48,3.277,8.14
+Collin Chandler,Kentucky,2,9.6944,11.0,5.5,1.7,7.674,13.05
+Malachi Palmer,Villanova,1,4.6061,11.0,11.0,1.39,3.944,5.47
+Larry Johnson,McNeese St.,1,17.4118,15.0,15.0,1.0,21.0,21.0
+Brennan Walton,Michigan St.,3,0.4167,0.0,0.0,2.48,1.17,2.91
+Howard Eisley Jr.,Michigan,6,0.3333,0.0,0.0,5.95,0.348,2.07
+Josh Omojafo,South Florida,1,11.3235,0.0,0.0,1.59,11.291,18.0
+Yoav Berman,Queens,1,12.3429,5.0,5.0,1.73,11.62,20.07
+Maban Jabriel,Queens,1,7.6571,9.0,9.0,1.73,8.099,13.99
+Matt Hodge,Villanova,1,9.2414,0.0,0.0,1.39,12.149,16.86
+CJ Brown,South Florida,1,10.8824,0.0,0.0,1.59,11.515,18.36
+Somto Cyril,Georgia,1,9.303,0.0,0.0,1.0,6.827,6.83
+Carmelo Pacheco,UCF,1,4.6129,0.0,0.0,1.0,5.296,5.3
+Kam Williams,Kentucky,2,6.0417,8.0,4.0,1.7,5.94,10.1
+Adrian Wooley,Louisville,2,8.6571,21.0,10.5,2.24,8.661,19.37
+Jeremiah Wilkinson,Georgia,1,17.4194,30.0,30.0,1.0,20.339,20.34
+JJ Rembert,McNeese St.,1,0.5,0.0,0.0,1.0,0.0,0.0
+Morez Johnson Jr.,Michigan,6,13.1,77.0,12.8333,5.95,12.912,76.78
+Trent Noah,Kentucky,2,2.963,0.0,0.0,1.7,2.829,4.81
+Divine Ugochukwu,Michigan St.,3,5.1364,0.0,0.0,2.48,4.97,12.35
+L.J. Cason,Michigan,6,8.3571,0.0,0.0,5.95,10.092,60.01
+Biggie Patterson,Hofstra,1,9.5484,0.0,0.0,1.0,6.644,6.64
+Tyler Tanner,Vanderbilt,2,19.5,53.0,26.5,2.52,19.06,48.07
+John Bol,UCF,1,5.8788,0.0,0.0,1.0,4.765,4.77
+Zach Tow,Kentucky,2,0.5714,0.0,0.0,1.7,2.588,4.4
+Joshua DeCady,Hofstra,1,6.2121,2.0,2.0,1.0,3.994,3.99
+Devin Haid,South Florida,1,3.2609,0.0,0.0,1.59,2.524,4.02
+Khani Rooths,Louisville,2,5.2903,5.0,2.5,2.24,3.926,8.78
+Jamichael Stillwell,UCF,1,11.6129,0.0,0.0,1.0,12.468,12.47
+Trent Burns,Missouri,1,2.0455,2.0,2.0,1.0,3.555,3.56
+T.O. Barrett,Missouri,1,8.6364,0.0,0.0,1.0,8.064,8.06
+Annor Boateng,Missouri,1,2.7333,0.0,0.0,1.0,3.506,3.51
+Kanon Catchings,Georgia,1,11.5938,0.0,0.0,1.0,12.109,12.11
+Jaylon Dean-Vines,Vanderbilt,2,0.9,0.0,0.0,2.52,4.111,10.37
+Alex Tsynkevich,Hofstra,1,0.75,0.0,0.0,1.0,1.798,1.8
+Jake Wilkins,Georgia,1,4.9375,5.0,5.0,1.0,4.625,4.62
+Reid Celestin,Queens,1,0.1765,0.0,0.0,1.73,1.806,3.12
+Isaiah Henry,Queens,1,2.9615,5.0,5.0,1.73,1.618,2.79
+Jordan Watford,Queens,1,11.8,10.0,10.0,1.73,10.536,18.19
+Kam Clark,Queens,1,1.7778,4.0,4.0,1.73,2.465,4.26
+Oscar Goodman,Michigan,6,1.375,5.0,0.8333,5.95,1.732,10.3
+Zachary Johnson,UCF,1,0.0,0.0,0.0,1.0,3.073,3.07
+Denham Wojcik,Michigan St.,3,0.4839,4.0,1.3333,2.48,1.393,3.46
+Christian Jeffrey,Villanova,1,3.0455,0.0,0.0,1.39,4.89,6.78
+Tristan Beckford,South Florida,1,2.619,0.0,0.0,1.59,2.655,4.23
+Jayden Leverett,Vanderbilt,2,0.9615,0.0,0.0,2.52,1.39,3.51
+Nicholas Randall,Missouri,1,0.6818,0.0,0.0,1.0,3.63,3.63
+Cameron Ward,Michigan St.,3,5.0588,17.0,5.6667,2.48,3.268,8.12
+Jordan Scott,Michigan St.,3,5.8286,15.0,5.0,2.48,6.111,15.18
+Caleb Sanders,South Florida,1,2.8182,0.0,0.0,1.59,2.905,4.63
+Victory Onuetu,Hofstra,1,4.6571,4.0,4.0,1.0,3.239,3.24
+Mikel Brown Jr.,Louisville,2,18.1905,0.0,0.0,2.24,19.961,44.64
+Kareem Stagg,Georgia,1,4.7576,5.0,5.0,1.0,4.203,4.2
+Sananda Fru,Louisville,2,9.0,12.0,6.0,2.24,7.858,17.57
+Peitok Machar,McNeese St.,1,3.5294,0.0,0.0,1.0,1.489,1.49
+Malick Kordel,Michigan,6,1.2143,2.0,0.3333,5.95,1.099,6.53
+Winters Grady,Michigan,6,2.8889,0.0,0.0,5.95,2.188,13.01
+Trey McKenney,Michigan,6,9.925,72.0,12.0,5.95,9.611,57.15
+Wes Enis,South Florida,1,16.4062,0.0,0.0,1.59,14.025,22.36
+Preston Edmead,Hofstra,1,16.0857,24.0,24.0,1.0,14.52,14.52
+Acaden Lewis,Villanova,1,12.1515,7.0,7.0,1.39,13.024,18.07
+Chandler Bing,Vanderbilt,2,3.6111,6.0,3.0,2.52,3.113,7.85
+Vangelis Zougris,Louisville,2,2.6296,14.0,7.0,2.24,3.877,8.67
+Will Hanke,Louisville,2,0.2,0.0,0.0,2.24,1.368,3.06
+Tyler Crider,Queens,1,0.0,0.0,0.0,1.73,1.674,2.89
+Malachi Moreno,Kentucky,2,7.7778,7.0,3.5,1.7,7.166,12.19
+Andrija Jelavic,Kentucky,2,5.4688,2.0,1.0,1.7,4.74,8.06
+Jasper Johnson,Kentucky,2,4.9429,3.0,1.5,1.7,2.053,3.49
+Gavin Hightower,South Florida,1,4.0769,0.0,0.0,1.59,4.112,6.55
+Adriel Nyorha,South Florida,1,3.7308,0.0,0.0,1.59,3.244,5.17
+Jaeden Roberts,Hofstra,1,4.087,0.0,0.0,1.0,3.673,3.67
+Latrell Wrightsell Jr.,Alabama,3,13.1852,50.0,16.6667,2.76,12.72,35.11
+Markhi Strickland,North Dakota St.,1,11.6,6.0,6.0,1.11,11.204,12.42
+Joey Madimba,Prairie View A&M,1,8.0741,0.0,0.0,1.04,9.76,10.18
+Nate Heise,Iowa St.,3,5.7027,52.0,17.3333,3.19,5.084,16.21
+Brandon Noel,Ohio St.,1,6.625,0.0,0.0,1.75,7.508,13.16
+Tai'Reon Joseph,Prairie View A&M,1,17.6897,0.0,0.0,1.04,20.574,21.47
+Puff Johnson,Ohio St.,1,2.3333,0.0,0.0,1.75,3.628,6.36
+Nick Boyd,Wisconsin,1,20.7429,27.0,27.0,2.05,25.009,51.36
+Houston Mallette,Alabama,3,6.5714,18.0,6.0,2.76,4.564,12.6
+Charles Bediako,Alabama,3,10.0,0.0,0.0,2.76,8.891,24.54
+Riley Mulvey,Siena,1,3.8846,6.0,6.0,1.27,4.894,6.23
+Evan Nelson,Arizona,5,0.56,0.0,0.0,4.73,3.148,14.9
+Noah Feddersen,North Dakota St.,1,9.2857,7.0,7.0,1.11,9.614,10.66
+Kolby King,Utah St.,2,7.5,10.0,5.0,2.57,6.501,16.71
+Jayden Pierre,TCU,2,10.1429,8.0,4.0,1.39,8.559,11.9
+Antwone Woolfolk,Miami OH,1,9.8182,0.0,0.0,1.0,11.084,11.08
+Emil Skytta,North Dakota St.,1,3.7308,5.0,5.0,1.11,3.787,4.2
+Harry Wessels,Saint Mary's,1,4.7812,0.0,0.0,1.46,4.843,7.07
+Eric Mulder,Iowa St.,3,0.95,2.0,0.6667,3.19,0.311,0.99
+Trey Stuart,TCU,2,0.0,0.0,0.0,1.39,2.321,3.23
+Charles Stone,Kennesaw St.,1,0.75,0.0,0.0,1.0,1.686,1.69
+Eric Holland,Kennesaw St.,1,1.2,0.0,0.0,1.0,2.599,2.6
+Damari Wheeler-Thomas,North Dakota St.,1,14.4688,16.0,16.0,1.11,18.92,20.97
+Isaac Gard,Wisconsin,1,0.7857,0.0,0.0,2.05,3.607,7.41
+Cade Bennett,Saint Mary's,1,1.0,0.0,0.0,1.46,1.732,2.53
+Jackson Francois,Arizona,5,0.4,0.0,0.0,4.73,2.374,11.23
+Zach Keller,Utah St.,2,3.4571,6.0,3.0,2.57,4.054,10.42
+Marcus Jackson,Siena,1,0.5,0.0,0.0,1.27,3.06,3.89
+MJ Collins,Utah St.,2,17.5,32.0,16.0,2.57,21.394,54.98
+Perry Smith Jr.,Kennesaw St.,1,2.9615,0.0,0.0,1.0,4.46,4.46
+Andrew Rohde,Wisconsin,1,5.7353,6.0,6.0,2.05,5.26,10.8
+Tanner Toolson,TCU,2,7.6857,5.0,2.5,1.39,7.205,10.02
+Christoph Tilly,Ohio St.,1,11.0,10.0,10.0,1.75,10.106,17.71
+Drake Allen,Utah St.,2,7.9143,22.0,11.0,2.57,7.876,20.24
+Bruce Thornton,Ohio St.,1,19.9118,10.0,10.0,1.75,18.937,33.18
+Peter Suder,Miami OH,1,14.7576,0.0,0.0,1.0,17.414,17.41
+Jaden Bradley,Arizona,5,13.2821,66.0,13.2,4.73,19.939,94.37
+Tamin Lipsey,Iowa St.,3,13.4706,47.0,15.6667,3.19,11.701,37.31
+Simeon Cottle,Kennesaw St.,1,20.2353,0.0,0.0,1.0,26.45,26.45
+Noah Williamson,Alabama,3,1.3333,11.0,3.6667,2.76,1.407,3.88
+Brendan Coyle,Siena,1,8.7143,12.0,12.0,1.27,7.623,9.7
+Mason Falslev,Utah St.,2,16.0,30.0,15.0,2.57,16.397,42.14
+Braeden Carrington,Wisconsin,1,8.2647,5.0,5.0,2.05,6.857,14.08
+Joshua Jefferson,Iowa St.,3,16.4286,2.0,0.6667,3.19,16.558,52.79
+Kevin Gad,Saint Mary's,1,1.4286,0.0,0.0,1.46,0.462,0.67
+Tobe Awaka,Arizona,5,9.2821,41.0,8.2,4.73,9.173,43.41
+Anthony Dell'Orso,Arizona,5,8.4615,25.0,5.0,4.73,10.26,48.56
+Garry Clark,Utah St.,2,6.9444,20.0,10.0,2.57,6.237,16.03
+John Blackwell,Wisconsin,1,19.1176,22.0,22.0,2.05,19.79,40.64
+Jack Janicki,Wisconsin,1,2.2308,0.0,0.0,2.05,1.726,3.54
+Nolan Winter,Wisconsin,1,13.0968,8.0,8.0,2.05,10.521,21.61
+Milan Momcilovic,Iowa St.,3,16.8649,43.0,14.3333,3.19,16.927,53.97
+Jace Posey,TCU,2,4.5926,4.0,2.0,1.39,2.219,3.09
+Gabe Cupps,Ohio St.,1,1.6667,3.0,3.0,1.75,2.614,4.58
+Almar Atlason,Miami OH,1,9.9118,0.0,0.0,1.0,10.964,10.96
+Dontae Horne,Prairie View A&M,1,20.1081,0.0,0.0,1.04,26.31,27.45
+Blake Buchanan,Iowa St.,3,8.5135,28.0,9.3333,3.19,7.94,25.31
+Marcel Bryant,Prairie View A&M,1,6.5385,0.0,0.0,1.04,5.952,6.21
+Jaden Harris,Kennesaw St.,1,7.6,0.0,0.0,1.0,8.282,8.28
+Tucker Anderson,Utah St.,2,3.44,0.0,0.0,2.57,3.639,9.35
+Rory Hawke,Saint Mary's,1,2.375,0.0,0.0,1.46,3.996,5.83
+Ryan Bolton Jr.,Prairie View A&M,1,1.2941,0.0,0.0,1.04,0.998,1.04
+Cade Kelderman,Iowa St.,3,0.8889,0.0,0.0,3.19,1.526,4.86
+Karson Templin,Utah St.,2,8.8056,9.0,4.5,2.57,7.927,20.37
+Aden Holloway,Alabama,3,16.8214,0.0,0.0,2.76,15.835,43.71
+Andrew McKeever,Saint Mary's,1,8.1515,0.0,0.0,1.46,9.741,14.22
+Taylor Bol Bowen,Alabama,3,6.3333,23.0,7.6667,2.76,6.318,17.44
+Evan Ipsaro,Miami OH,1,13.9167,0.0,0.0,1.0,15.89,15.89
+Eian Elmer,Miami OH,1,12.6765,0.0,0.0,1.0,14.535,14.54
+Brock Harding,TCU,2,8.0286,16.0,8.0,1.39,5.043,7.01
+Paulius Murauskas,Saint Mary's,1,18.3636,4.0,4.0,1.46,20.78,30.33
+Jackson Cook,Arizona,5,0.0,0.0,0.0,4.73,2.204,10.43
+Motiejus Krivas,Arizona,5,10.4359,51.0,10.2,4.73,17.471,82.69
+RJ Jones,TCU,2,2.5556,0.0,0.0,1.39,2.967,4.13
+RJ Johnson,Kennesaw St.,1,14.5,15.0,15.0,1.0,20.226,20.23
+Frankquon Sherman,Kennesaw St.,1,10.4,13.0,13.0,1.0,9.934,9.93
+Taison Chatman,Ohio St.,1,4.3214,0.0,0.0,1.75,4.629,8.11
+Devin Royal,Ohio St.,1,13.6875,14.0,14.0,1.75,15.599,27.33
+Luke Kearney,Utah St.,2,1.6667,0.0,0.0,2.57,2.355,6.05
+Braylen Nash,Ohio St.,1,0.0,0.0,0.0,1.75,4.206,7.37
+Treyson Anderson,North Dakota St.,1,10.4286,10.0,10.0,1.11,9.569,10.61
+Andy Stefonowicz,North Dakota St.,1,9.1143,6.0,6.0,1.11,9.854,10.92
+Carson Smith,North Dakota St.,1,3.0,0.0,0.0,1.11,1.869,2.07
+John Mobley Jr.,Ohio St.,1,15.6774,15.0,15.0,1.75,18.216,31.92
+Liutauras Lelevicius,TCU,2,8.0294,5.0,2.5,1.39,5.775,8.03
+Jack Robison,Wisconsin,1,1.0,0.0,0.0,2.05,2.233,4.59
+Jordy Barnes,Utah St.,2,0.8824,0.0,0.0,2.57,1.346,3.46
+Luke Skaljac,Miami OH,1,10.2812,0.0,0.0,1.0,11.294,11.29
+Brant Byers,Miami OH,1,14.2059,0.0,0.0,1.0,18.905,18.9
+Aiden Sherrell,Alabama,3,11.1471,35.0,11.6667,2.76,11.315,31.23
+Labaron Philon,Alabama,3,21.9697,73.0,24.3333,2.76,26.07,71.96
+Ramone Seals,Kennesaw St.,1,7.6364,0.0,0.0,1.0,5.829,5.83
+Braedan Lue,Kennesaw St.,1,10.9429,5.0,5.0,1.0,14.357,14.36
+Dominick Nelson,Iowa St.,3,3.6667,10.0,3.3333,3.19,2.473,7.88
+Ivan Njegovan,Ohio St.,1,2.6333,0.0,0.0,1.75,4.122,7.22
+Addison Arnold,Arizona,5,0.4,2.0,0.4,4.73,1.653,7.82
+Chris Torres,Siena,1,0.3333,0.0,0.0,1.27,3.624,4.61
+Cory Wells,Prairie View A&M,1,13.1892,0.0,0.0,1.04,12.512,13.06
+Sven Djopmo,Arizona,5,0.5263,0.0,0.0,4.73,1.732,8.2
+Riccardo Greppi,Wisconsin,1,0.0,0.0,0.0,2.05,2.186,4.49
+Joshua Dent,Saint Mary's,1,13.1515,18.0,18.0,1.46,11.426,16.68
+Mikey Lewis,Saint Mary's,1,13.9394,5.0,5.0,1.46,14.364,20.96
+Liam Campbell,Saint Mary's,1,4.9091,15.0,15.0,1.46,4.149,6.06
+Oliver Faubert,Saint Mary's,1,0.1818,0.0,0.0,1.46,2.201,3.21
+Austin Rapp,Wisconsin,1,9.7,12.0,12.0,2.05,8.736,17.94
+Gavin Doty,Siena,1,17.9714,21.0,21.0,1.27,18.296,23.28
+Micah Robinson,TCU,2,10.9143,36.0,18.0,1.39,9.905,13.77
+Ashton Simmons,TCU,2,1.0,0.0,0.0,1.39,1.074,1.49
+Jalil Bethea,Alabama,3,3.8846,0.0,0.0,2.76,4.498,12.42
+Colin White,Ohio St.,1,0.8621,0.0,0.0,1.75,3.248,5.69
+Justice Shoats,Siena,1,13.0571,8.0,8.0,1.27,7.365,9.37
+Keitenn Bristow,Alabama,3,3.6,0.0,0.0,2.76,1.785,4.93
+David Punch,TCU,2,14.0588,20.0,10.0,1.39,13.149,18.28
+Vianney Salatchoum,TCU,2,1.1304,2.0,1.0,1.39,2.34,3.25
+Tony Duckett,Saint Mary's,1,3.1364,0.0,0.0,1.46,4.109,6.0
+Corey Dunning,Prairie View A&M,1,1.2353,0.0,0.0,1.04,3.107,3.24
+Lance Williams,Prairie View A&M,1,10.0811,0.0,0.0,1.04,7.143,7.45
+Tay Smith,North Dakota St.,1,7.6571,6.0,6.0,1.11,6.166,6.83
+Koa Peat,Arizona,5,14.1111,86.0,17.2,4.73,22.783,107.83
+Sidi Gueye,Arizona,5,1.2692,4.0,0.8,4.73,4.203,19.89
+Brayden Burries,Arizona,5,16.0513,84.0,16.8,4.73,22.934,108.54
+Ivan Kharchenkov,Arizona,5,10.4103,62.0,12.4,4.73,17.729,83.91
+Hassane Diallo,Prairie View A&M,1,3.0,0.0,0.0,1.04,2.73,2.85
+Preston Murphy Jr.,Alabama,3,0.25,0.0,0.0,2.76,0.393,1.08
+Jannoy Thomas,Prairie View A&M,1,2.1613,0.0,0.0,1.04,2.102,2.19
+Elijah Mitchell,Prairie View A&M,1,2.4286,0.0,0.0,1.04,2.605,2.72
+Dominykas Pleta,Iowa St.,3,4.4,11.0,3.6667,3.19,2.673,8.52
+Anthony Rise,Iowa St.,3,0.1818,0.0,0.0,3.19,0.0,0.0
+Xzavion Mitchell,Iowa St.,3,1.0,0.0,0.0,3.19,0.0,0.0
+Killyan Toure,Iowa St.,3,8.5946,44.0,14.6667,3.19,7.041,22.45
+Jamarion Batemon,Iowa St.,3,6.6486,13.0,4.3333,3.19,4.986,15.89
+Will Garlock,Wisconsin,1,1.0667,0.0,0.0,2.05,2.873,5.9
+Owen Schlager,Siena,1,2.8,0.0,0.0,1.27,2.051,2.61
+Christian Jones,Siena,1,4.1714,0.0,0.0,1.27,3.812,4.85
+Davion Hannah,Alabama,3,3.3,0.0,0.0,2.76,3.477,9.6
+Amari Allen,Alabama,3,11.4062,27.0,9.0,2.76,9.475,26.15
+London Jemison,Alabama,3,6.2121,20.0,6.6667,2.76,3.204,8.84
+Dillan Shaw,Saint Mary's,1,7.5455,8.0,8.0,1.46,8.769,12.8
+Mathieu Grujicic,Ohio St.,1,1.0,0.0,0.0,1.75,1.747,3.06
+Dwayne Aristode,Arizona,5,3.8286,10.0,2.0,4.73,4.859,23.0
+Kayden Edwards,TCU,2,3.2143,0.0,0.0,1.39,2.511,3.49
+Tyler Robbins,Miami OH,1,3.0741,0.0,0.0,1.0,3.517,3.52
+Justin Kirby,Miami OH,1,6.2381,0.0,0.0,1.0,7.63,7.63
+Trey Perry,Miami OH,1,5.7812,0.0,0.0,1.0,4.626,4.63
+Kyle Waltz,Miami OH,1,3.0,0.0,0.0,1.0,2.724,2.72
+Antonio Chandler,Siena,1,7.3448,0.0,0.0,1.27,9.745,12.4
+Mantas Juzenas,Saint Mary's,1,2.0769,0.0,0.0,1.46,2.452,3.58
+Francis Folefac,Siena,1,11.3143,18.0,18.0,1.27,14.486,18.43
+Max Majerle,North Dakota St.,1,1.0,0.0,0.0,1.11,2.759,3.06
+Keeshawn Mason,Prairie View A&M,1,4.5862,0.0,0.0,1.04,4.225,4.41
+Isaiah Henderson,Siena,1,3.7857,0.0,0.0,1.27,3.693,4.7
+Zach Kinziger,Wisconsin,1,1.3125,0.0,0.0,2.05,1.228,2.52
+Hayden Jones,Wisconsin,1,1.6667,0.0,0.0,2.05,2.634,5.41
+Aleksas Bieliauskas,Wisconsin,1,4.8857,2.0,2.0,2.05,4.869,10.0
+Amir Taylor,Kennesaw St.,1,7.4848,15.0,15.0,1.0,7.536,7.54
+Elijah Perryman,Utah St.,2,4.4444,4.0,2.0,2.57,3.377,8.68
+Adlan Elamin,Utah St.,2,6.6857,19.0,9.5,2.57,6.041,15.53
+Trey Simpson,Kennesaw St.,1,9.0,2.0,2.0,1.0,6.962,6.96
+Darius Washington III,Kennesaw St.,1,5.25,0.0,0.0,1.0,1.057,1.06
+Xavier Edmonds,TCU,2,12.7143,28.0,14.0,1.39,11.27,15.67
+Riley Massey,North Dakota St.,1,1.3333,0.0,0.0,1.11,0.123,0.14
+Trevian Carson,North Dakota St.,1,11.9429,11.0,11.0,1.11,12.294,13.63
+Caleb Schoenrock,North Dakota St.,1,0.2222,0.0,0.0,1.11,1.982,2.2
+Riley Saunders,North Dakota St.,1,1.6667,0.0,0.0,1.11,4.079,4.52
+Tasman Goodrick,Siena,1,9.6667,0.0,0.0,1.27,11.52,14.66
+Amare Bynum,Ohio St.,1,9.7353,12.0,12.0,1.75,8.568,15.01
+Kaden Rickard,Kennesaw St.,1,5.8286,14.0,14.0,1.0,2.044,2.04
+Jacob Martin,Alabama,3,0.3,0.0,0.0,2.76,3.927,10.84
+Chase Johnston,High Point,2,6.4412,23.0,11.5,1.05,6.82,7.19
+Tramon Mark,Texas,3,13.9722,71.0,23.6667,1.94,14.922,28.9
+Cam'Ron Fletcher,High Point,2,13.1852,39.0,19.5,1.05,13.475,14.2
+Dwayne Koroma,Connecticut,6,1.4118,0.0,0.0,4.04,1.878,7.59
+Babacar Diallo,High Point,2,2.2941,0.0,0.0,1.05,2.531,2.67
+Scotty Washington,High Point,2,8.1944,0.0,0.0,1.05,8.675,9.14
+Cole Bott,Texas,3,0.5,0.0,0.0,1.94,1.62,3.14
+Malachi Smith,Connecticut,6,3.6,24.0,4.0,4.04,2.528,10.22
+Lassina Traore,Texas,3,3.4348,0.0,0.0,1.94,2.137,4.14
+Sam Alamutu,Wright St.,1,2.8529,0.0,0.0,1.0,3.805,3.8
+Trevon Blassingame,Idaho,1,3.8571,8.0,8.0,1.49,5.742,8.56
+Jack Payne,Idaho,1,6.6176,3.0,3.0,1.49,6.636,9.89
+Cam Thrower,Penn,1,6.037,0.0,0.0,1.0,6.897,6.9
+Camden Heide,Texas,3,5.8571,14.0,4.6667,1.94,4.972,9.63
+Tre Donaldson,Miami FL,2,16.4,30.0,15.0,1.63,16.084,26.28
+Robbie Avila,Saint Louis,2,12.8,0.0,0.0,1.73,13.762,23.87
+Vincent Brady II,High Point,2,5.24,2.0,1.0,1.05,2.203,2.32
+Ethan Roberts,Penn,1,16.913,0.0,0.0,1.0,14.155,14.16
+LeJuan Watts,Texas Tech,2,11.7576,30.0,15.0,2.06,11.343,23.31
+Alex Karaban,Connecticut,6,13.175,97.0,16.1667,4.04,14.914,60.31
+Brendan Hausen,Iowa,4,3.9524,0.0,0.0,2.42,3.995,9.66
+Logan Woods,Wright St.,1,5.2857,0.0,0.0,1.0,3.633,3.63
+Isaiah Brickner,Idaho,1,11.8571,4.0,4.0,1.49,14.733,21.96
+Ernest Udeh Jr.,Miami FL,2,6.6667,6.0,3.0,1.63,7.234,11.82
+Kellen Thames,Saint Louis,2,9.7273,0.0,0.0,1.73,9.01,15.63
+Jordan Pope,Texas,3,13.1111,45.0,15.0,1.94,16.132,31.24
+Ben Vander Wal,Furman,1,7.1765,0.0,0.0,1.41,9.278,13.08
+Tom House,Furman,1,8.5152,21.0,21.0,1.41,7.603,10.72
+Jayden Dawson,Kansas,2,2.125,0.0,0.0,1.8,1.472,2.65
+Paul Otieno,Saint Louis,2,5.3429,0.0,0.0,1.73,5.681,9.86
+Terry Anderson,High Point,2,15.9722,30.0,15.0,1.05,18.182,19.16
+Tyeree Bryan,Texas Tech,2,3.4545,0.0,0.0,2.06,2.85,5.86
+Bryan Etumnu,Wright St.,1,3.3529,0.0,0.0,1.0,2.432,2.43
+Jaden Schertz,Saint Louis,2,0.6154,0.0,0.0,1.73,2.57,4.46
+Rob Martin,High Point,2,15.9714,53.0,26.5,1.05,16.532,17.42
+Malik Reneau,Miami FL,2,18.9143,40.0,20.0,1.63,21.563,35.23
+Donovan Atwell,Texas Tech,2,13.5,27.0,13.5,2.06,13.706,28.17
+Johnnie Walter,Penn,1,1.0,0.0,0.0,1.0,3.327,3.33
+Wilder Evers,Kansas,2,1.1429,0.0,0.0,1.8,3.038,5.47
+Chendall Weaver,Texas,3,5.8333,28.0,9.3333,1.94,5.661,10.96
+Tre White,Kansas,2,13.5143,16.0,8.0,1.8,14.365,25.87
+Michael Zanoni,Penn,1,11.8333,0.0,0.0,1.0,11.864,11.86
+Dion Brown,Saint Louis,2,11.3429,0.0,0.0,1.73,13.516,23.45
+Tarris Reed Jr.,Connecticut,6,14.7143,117.0,19.5,4.04,10.881,44.0
+Brody Rowbury,Idaho,1,7.6944,3.0,3.0,1.49,10.313,15.37
+Isaac Holmes,Saint Louis,2,0.7857,0.0,0.0,1.73,2.1,3.64
+Simeon Wilcher,Texas,3,5.5833,4.0,1.3333,1.94,2.962,5.74
+Seth Joba,Idaho,1,5.1667,0.0,0.0,1.49,4.943,7.37
+Youssouf Singare,High Point,2,1.2812,0.0,0.0,1.05,2.264,2.39
+Jayden Ross,Connecticut,6,4.5789,24.0,4.0,4.04,4.55,18.4
+Brady Dunlap,Saint Louis,2,7.0294,0.0,0.0,1.73,8.739,15.16
+Dailyn Swain,Texas,3,17.3056,53.0,17.6667,1.94,21.929,42.47
+Silas Demary Jr.,Connecticut,6,10.1026,24.0,4.0,4.04,10.349,41.85
+Alvaro Folgueiras,Iowa,4,8.4324,44.0,11.0,2.42,8.709,21.05
+Solomon Callaghan,Wright St.,1,10.1515,18.0,18.0,1.0,9.972,9.97
+Augustus Gerhart,Penn,1,5.4667,0.0,0.0,1.0,7.521,7.52
+Niklas Polonowski,Penn,1,1.3913,0.0,0.0,1.0,2.497,2.5
+Cooper Bowser,Furman,1,13.76,9.0,9.0,1.41,14.208,20.03
+Michael Imariagbe,Wright St.,1,12.0,19.0,19.0,1.0,13.488,13.49
+Tru Washington,Miami FL,2,11.9355,20.0,10.0,1.63,13.902,22.71
+JT Toppin,Texas Tech,2,21.84,0.0,0.0,2.06,21.467,44.12
+Quentin Jones,Saint Louis,2,9.0857,0.0,0.0,1.73,8.679,15.06
+Miles Klapper,Idaho,1,3.7,2.0,2.0,1.49,4.487,6.69
+Elmarko Jackson,Kansas,2,4.8235,8.0,4.0,1.8,3.088,5.56
+Eddrin Bronson,Furman,1,5.4412,0.0,0.0,1.41,6.099,8.6
+Kolton Mitchell,Idaho,1,13.7273,14.0,14.0,1.49,13.755,20.5
+Trey Green,Saint Louis,2,10.7353,0.0,0.0,1.73,13.048,22.64
+Kael Combs,Iowa,4,6.1351,32.0,8.0,2.42,10.448,25.26
+Cam Manyawu,Iowa,4,6.5946,11.0,2.75,2.42,7.608,18.39
+Conrad Martinez,High Point,2,8.8056,2.0,1.0,1.05,10.365,10.92
+Jamari McDowell,Kansas,2,3.3429,0.0,0.0,1.8,2.668,4.8
+Jaylin Stewart,Connecticut,6,4.1562,7.0,1.1667,4.04,2.842,11.49
+Solo Ball,Connecticut,6,12.8462,0.0,0.0,4.04,11.963,48.38
+Justin Cross,Kansas,2,0.0,0.0,0.0,1.8,1.884,3.39
+Jack Francis,Texas Tech,2,0.0,0.0,0.0,2.06,2.272,4.67
+TJ Power,Penn,1,16.4,0.0,0.0,1.0,17.167,17.17
+Asa Thomas,Furman,1,11.9286,0.0,0.0,1.41,13.808,19.47
+Melvin Council Jr.,Kansas,2,12.7143,19.0,9.5,1.8,12.874,23.18
+Jordyn Kee,Miami FL,2,0.375,0.0,0.0,1.63,1.255,2.05
+Tavion Banks,Iowa,4,10.2162,33.0,8.25,2.42,10.024,24.23
+Joey Matteoni,Iowa,4,1.5455,0.0,0.0,2.42,2.819,6.81
+Isaia Howard,Iowa,4,5.0541,8.0,2.0,2.42,5.631,13.61
+Anthon McDermott,Texas,3,0.8571,0.0,0.0,1.94,1.289,2.5
+Cooper Koch,Iowa,4,7.8378,37.0,9.25,2.42,10.21,24.68
+Charles Johnston,Furman,1,9.8286,10.0,10.0,1.41,10.092,14.23
+Leon Horner,Texas Tech,2,2.7083,12.0,6.0,2.06,1.668,3.43
+Josiah Moseley,Texas Tech,2,5.5,22.0,11.0,2.06,4.993,10.26
+Nic Codie,Texas,3,4.125,19.0,6.3333,1.94,3.153,6.11
+Alex Bruskotter,Wright St.,1,4.5333,0.0,0.0,1.0,2.505,2.5
+Andrea Holden,Wright St.,1,6.1429,1.0,1.0,1.0,5.446,5.45
+Josh Ibukunoluwa,High Point,2,2.8125,0.0,0.0,1.05,1.496,1.58
+Dylan Williams,Penn,1,2.1429,0.0,0.0,1.0,2.283,2.28
+AJ Levine,Penn,1,8.2333,0.0,0.0,1.0,7.33,7.33
+Alex Massung,Penn,1,1.7,0.0,0.0,1.0,3.982,3.98
+David Fonville,High Point,2,0.4545,0.0,0.0,1.05,2.04,2.15
+Ishan Sharma,Saint Louis,2,9.1143,0.0,0.0,1.73,9.382,16.28
+Ewan Steele,Idaho,1,1.4667,0.0,0.0,1.49,3.139,4.68
+Jacob Koch,Iowa,4,0.4,0.0,0.0,2.42,4.185,10.12
+Dominic Pangonis,Wright St.,1,8.8529,5.0,5.0,1.0,8.009,8.01
+Christian Anderson,Texas Tech,2,18.5152,25.0,12.5,2.06,18.643,38.31
+Jazz Henderson,Texas Tech,2,0.8462,2.0,1.0,2.06,3.144,6.46
+Owen Aquino,High Point,2,9.25,13.0,6.5,1.05,11.44,12.05
+TJ Burch,Wright St.,1,12.4118,15.0,15.0,1.0,11.404,11.4
+Alec Millender,Connecticut,6,0.6111,2.0,0.3333,4.04,1.603,6.48
+Michelangelo Oberti,Penn,1,1.8333,0.0,0.0,1.0,3.037,3.04
+Bennett Stirtz,Iowa,4,19.8378,73.0,18.25,2.42,17.996,43.51
+Amari McCottry,Saint Louis,2,10.5294,0.0,0.0,1.73,10.87,18.86
+Will Thengvall,Kansas,2,0.0,0.0,0.0,1.8,0.862,1.55
+Braden Hausen,High Point,2,6.6667,9.0,4.5,1.05,7.379,7.78
+Marcus Allen,Miami FL,2,5.25,0.0,0.0,1.63,4.305,7.03
+Luke Bamgboye,Texas Tech,2,4.4762,4.0,2.0,2.06,2.914,5.99
+Flory Bidunga,Kansas,2,13.2571,18.0,9.0,1.8,12.953,23.33
+Matas Vokietaitis,Texas,3,15.5556,64.0,21.3333,1.94,14.679,28.43
+Birgir Irving,High Point,2,0.3,0.0,0.0,1.05,0.675,0.71
+Eric Reibe,Connecticut,6,5.925,6.0,1.0,4.04,4.231,17.11
+Owen Ritger,Furman,1,1.7059,0.0,0.0,1.41,4.21,5.94
+Abijah Franklin,Furman,1,4.375,0.0,0.0,1.41,6.822,9.62
+"John Laboy, II",Miami FL,2,1.1667,0.0,0.0,1.63,0.812,1.33
+Noam Dovrat,Miami FL,2,3.7778,3.0,1.5,1.63,3.424,5.6
+Salih Altuntas,Miami FL,2,1.625,0.0,0.0,1.63,1.886,3.08
+Shelton Henderson,Miami FL,2,13.8286,33.0,16.5,1.63,13.876,22.67
+Caden Miller,High Point,2,2.7692,0.0,0.0,1.05,1.423,1.5
+Bryson Tiller,Kansas,2,7.9143,6.0,3.0,1.8,6.556,11.81
+Samis Calderon,Kansas,2,0.375,0.0,0.0,1.8,2.576,4.64
+Darryn Peterson,Kansas,2,20.1667,49.0,24.5,1.8,19.547,35.2
+Uroš Paunović,Connecticut,6,0.1429,0.0,0.0,4.04,0.442,1.79
+Jacob Furphy,Connecticut,6,0.4286,0.0,0.0,4.04,1.372,5.55
+Jackson Rasmussen,Idaho,1,13.6286,5.0,5.0,1.49,8.862,13.21
+Jay Jones,Penn,1,3.8519,0.0,0.0,1.0,4.04,4.04
+Lucas-Allan Lueth,Penn,1,3.1724,0.0,0.0,1.0,4.802,4.8
+Dalton Scantlebury,Penn,1,5.8966,0.0,0.0,1.0,5.815,5.81
+Biko Johnson,Idaho,1,12.25,8.0,8.0,1.49,11.004,16.4
+Trevin Jirak,Iowa,4,3.4118,0.0,0.0,2.42,5.131,12.4
+Tate Sage,Iowa,4,6.1081,38.0,9.5,2.42,9.24,22.34
+Marial Akuentok,Texas Tech,2,1.1333,0.0,0.0,2.06,1.077,2.21
+Kohl Rosario,Kansas,2,3.3793,5.0,2.5,1.8,3.279,5.91
+Dante Allen,Miami FL,2,6.5667,17.0,8.5,1.63,4.094,6.69
+Paul Mbiya,Kansas,2,1.2381,12.0,6.0,1.8,2.077,3.74
+Nginyu Ngala,Kansas,2,1.3333,0.0,0.0,1.8,3.127,5.63
+Cole Bowser,Furman,1,5.15,6.0,6.0,1.41,4.244,5.98
+Alex Wilkins,Furman,1,17.7714,21.0,21.0,1.41,21.49,30.3
+Collin O'Neal,Furman,1,2.9412,0.0,0.0,1.41,4.37,6.16
+Aidan Sevilla,Idaho,1,1.7391,0.0,0.0,1.49,3.8,5.66
+Timotej Malovec,Miami FL,2,4.1818,0.0,0.0,1.63,2.069,3.38
+Cam Hutson,Saint Louis,2,1.7778,0.0,0.0,1.73,1.41,2.45
+Jax Kerr,Saint Louis,2,2.7778,0.0,0.0,1.73,2.221,3.85
+Braylon Mullins,Connecticut,6,12.0,73.0,12.1667,4.04,11.034,44.62
+Declan Duru Jr.,Texas,3,1.25,0.0,0.0,1.94,1.315,2.55
+Jaylen Petty,Texas Tech,2,9.8788,33.0,16.5,2.06,9.995,20.54
+Nolan Groves,Texas Tech,2,0.913,1.0,0.5,2.06,1.414,2.91
+Kellen Pickett,Wright St.,1,8.5429,2.0,2.0,1.0,8.167,8.17
+Michael Cooper,Wright St.,1,13.4194,13.0,13.0,1.0,12.574,12.57
